@@ -33,3 +33,7 @@ python3 tools/validate_terms.py
 ## 技术
 
 Kotlin + Jetpack Compose，单 Activity，最低支持 Android 8.0（API 26）。
+
+## 图片来源
+
+词条配图均为真实照片，来自 Wikimedia Commons（CC0 / CC BY / CC BY-SA / 公有领域），经裁剪缩放后使用。逐张来源、作者与许可证见 [ATTRIBUTIONS.md](ATTRIBUTIONS.md)。
