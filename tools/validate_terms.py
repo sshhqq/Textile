@@ -29,18 +29,18 @@ def main() -> int:
         return 1
     if not isinstance(data, dict) or set(data) != {"version", "terms"}:
         errors.append("top level must be exactly {version, terms}")
-    if data.get("version") != 1:
-        errors.append("version must be 1")
+    if data.get("version") != 2:
+        errors.append("version must be 2")
     terms = data.get("terms")
     if not isinstance(terms, list):
         print("FAIL: terms must be a list")
         return 1
-    if len(terms) != 100:
-        errors.append(f"total must be 100, got {len(terms)}")
+    if len(terms) != 500:
+        errors.append(f"total must be 500, got {len(terms)}")
     counts = Counter(t.get("category") for t in terms if isinstance(t, dict))
     for cat in sorted(CATEGORIES):
-        if counts.get(cat, 0) != 25:
-            errors.append(f"category {cat} must have 25, got {counts.get(cat, 0)}")
+        if counts.get(cat, 0) != 125:
+            errors.append(f"category {cat} must have 125, got {counts.get(cat, 0)}")
     ids = [t.get("id") for t in terms if isinstance(t, dict)]
     if len(ids) != len(set(ids)):
         dup = [i for i, c in Counter(ids).items() if c > 1]
@@ -72,7 +72,7 @@ def main() -> int:
             print(f" - {e}")
         return 1
     print(f"OK: {path}")
-    print(f"total=100 categories={dict(sorted(counts.items()))} unique_ids={len(set(ids))}")
+    print(f"total=500 categories={dict(sorted(counts.items()))} unique_ids={len(set(ids))}")
     print(f"fields_per_term={len(FIELDS)} features=3-4 image_rules=ok json=ok")
     return 0
 
