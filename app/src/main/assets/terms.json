@@ -1,0 +1,1905 @@
+{
+  "version": 1,
+  "terms": [
+    {
+      "id": "cotton",
+      "nameZh": "棉",
+      "nameEn": "Cotton",
+      "pinyin": "mián",
+      "category": "fiber",
+      "tagline": "天然植物纤维 · 柔软透气",
+      "definition": "棉是棉花种子表面的纤维，属于天然纤维素纤维。它的吸湿性较好，穿着柔软亲肤，但湿态下更易起皱。公定回潮率通常为8.5%，是纺织贸易和检验中常用的约定值。",
+      "features": [
+        "吸湿透气，亲肤舒适",
+        "耐碱性较好，耐酸性较差",
+        "易皱，弹性恢复较差"
+      ],
+      "uses": "广泛用于T恤、衬衫、内衣、毛巾和床品。",
+      "confusion": "棉是天然纤维，粘胶纤维虽也以纤维素为主要成分，却是经化学加工制成的再生纤维。",
+      "exampleEn": "This T-shirt is made of cotton.",
+      "exampleZh": "这件T恤是棉做的。",
+      "image": "cotton.webp"
+    },
+    {
+      "id": "flax",
+      "nameZh": "亚麻",
+      "nameEn": "Flax",
+      "pinyin": "yà má",
+      "category": "fiber",
+      "tagline": "天然麻纤维 · 凉爽挺括",
+      "definition": "亚麻取自亚麻植物的茎部韧皮纤维。纤维较粗硬、吸湿放湿快，织物凉爽透气且带有天然节结。它的弹性较差，成衣容易出现折皱。",
+      "features": [
+        "吸湿放湿快，夏季凉爽",
+        "强度较高，织物挺括",
+        "易皱，手感偏粗硬"
+      ],
+      "uses": "常用于夏季衬衫、裙装、桌布和家居纺织品。",
+      "confusion": "亚麻与苎麻都属麻类，但亚麻纤维通常更细柔，苎麻强度更高、光泽更明显。",
+      "exampleEn": "Flax fabric feels cool in summer.",
+      "exampleZh": "亚麻面料在夏天穿很凉爽。",
+      "image": "flax.webp"
+    },
+    {
+      "id": "ramie",
+      "nameZh": "苎麻",
+      "nameEn": "Ramie",
+      "pinyin": "zhù má",
+      "category": "fiber",
+      "tagline": "天然麻纤维 · 强韧有光泽",
+      "definition": "苎麻取自苎麻植物茎部的韧皮纤维，是我国传统纺织原料之一。它强度高、吸湿透气，织物挺括并有一定光泽。因纤维较硬挺，贴身穿着的柔软度不如棉。",
+      "features": [
+        "强度高，耐用性好",
+        "吸湿透气，不易霉变",
+        "较硬挺，弹性较差"
+      ],
+      "uses": "用于夏季服装、混纺面料、绳索和家居用品。",
+      "confusion": "苎麻不是亚麻：苎麻纤维更长更强，亚麻则相对细柔，布面节结更常见。",
+      "exampleEn": "Ramie is often blended with cotton.",
+      "exampleZh": "苎麻常与棉混纺。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "silk",
+      "nameZh": "蚕丝",
+      "nameEn": "Silk",
+      "pinyin": "cán sī",
+      "category": "fiber",
+      "tagline": "天然蛋白质纤维 · 光滑有光泽",
+      "definition": "蚕丝主要由家蚕吐丝结茧形成，属于天然蛋白质纤维。丝纤维细长光滑，织物光泽柔和、悬垂性好。它吸湿透气，但耐日光和耐碱性较弱，护理要温和。",
+      "features": [
+        "光泽柔和，手感滑爽",
+        "吸湿透气，悬垂性好",
+        "怕强碱和长时间暴晒"
+      ],
+      "uses": "用于丝绸服装、围巾、领带和高端床品。",
+      "confusion": "蚕丝是天然长丝，人造丝多指粘胶等再生纤维长丝，两者成分和来源不同。",
+      "exampleEn": "Silk scarves feel smooth and light.",
+      "exampleZh": "真丝围巾摸起来光滑轻盈。",
+      "image": "silk.webp"
+    },
+    {
+      "id": "wool",
+      "nameZh": "羊毛",
+      "nameEn": "Wool",
+      "pinyin": "yáng máo",
+      "category": "fiber",
+      "tagline": "天然动物纤维 · 保暖有弹性",
+      "definition": "羊毛主要来自绵羊毛发，属于蛋白质纤维。纤维表面有鳞片并带天然卷曲，能储存静止空气，因而保暖。羊毛吸湿性好、弹性较好，但受热受潮摩擦后可能毡缩。",
+      "features": [
+        "保暖性好，弹性较好",
+        "吸湿性强，透气舒适",
+        "易毡缩，需注意洗护"
+      ],
+      "uses": "用于毛衣、大衣、西装面料、毛毯和地毯。",
+      "confusion": "羊毛多指绵羊毛，羊绒来自山羊的细绒毛，后者更细更轻柔、价格通常更高。",
+      "exampleEn": "Wool keeps us warm in winter.",
+      "exampleZh": "羊毛让我们在冬天保持温暖。",
+      "image": "wool.webp"
+    },
+    {
+      "id": "cashmere",
+      "nameZh": "羊绒",
+      "nameEn": "Cashmere",
+      "pinyin": "yáng róng",
+      "category": "fiber",
+      "tagline": "山羊细绒 · 轻柔保暖",
+      "definition": "羊绒是山羊毛被中细软的绒毛纤维。它比普通羊毛更细、更轻，织物柔软贴身且保暖。产量较低、价格较高，耐磨性一般，起球后需细心护理。",
+      "features": [
+        "细软轻盈，手感柔糯",
+        "保暖性好，贴身舒适",
+        "产量低，价格较高"
+      ],
+      "uses": "用于高档毛衣、围巾、大衣和针织衫。",
+      "confusion": "羊绒不是绵羊毛的细毛，而是山羊绒毛；吊牌中的羊毛与羊绒不能混为一谈。",
+      "exampleEn": "This cashmere sweater is very soft.",
+      "exampleZh": "这件羊绒毛衣非常柔软。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "mohair",
+      "nameZh": "马海毛",
+      "nameEn": "Mohair",
+      "pinyin": "mǎ hǎi máo",
+      "category": "fiber",
+      "tagline": "安哥拉山羊毛 · 蓬松有光泽",
+      "definition": "马海毛来自安哥拉山羊的毛发。纤维较长、光泽明显，织物蓬松并带有毛茸感。它弹性与耐磨性较好，但贴身时部分人会觉得扎。",
+      "features": [
+        "光泽好，毛感蓬松",
+        "弹性较好，不易皱",
+        "贴身可能有刺痒感"
+      ],
+      "uses": "用于毛衣、围巾、大衣和装饰性针织面料。",
+      "confusion": "马海毛不是马毛，而是安哥拉山羊毛；名称来自音译，容易误解。",
+      "exampleEn": "Mohair gives the sweater a fluffy look.",
+      "exampleZh": "马海毛让毛衣看起来蓬松。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "polyester",
+      "nameZh": "涤纶",
+      "nameEn": "Polyester",
+      "pinyin": "dí lún",
+      "category": "fiber",
+      "tagline": "合成纤维 · 挺括抗皱快干",
+      "definition": "涤纶是聚酯纤维的商品名，属于合成纤维。它强度高、弹性恢复较好，织物挺括抗皱、易洗快干。缺点是吸湿性差，贴身闷热且容易产生静电和起球。",
+      "features": [
+        "强度高，抗皱挺括",
+        "易洗快干，保形性好",
+        "吸湿差，易静电起球"
+      ],
+      "uses": "用于运动服、外套、衬衫、窗帘和填充材料。",
+      "confusion": "涤纶与锦纶都是合成纤维：涤纶更挺括抗皱，锦纶耐磨和弹性通常更好但更怕日晒。",
+      "exampleEn": "Polyester dries faster than cotton.",
+      "exampleZh": "涤纶比棉干得更快。",
+      "image": "polyester.webp"
+    },
+    {
+      "id": "nylon",
+      "nameZh": "锦纶",
+      "nameEn": "Nylon",
+      "pinyin": "jǐn lún",
+      "category": "fiber",
+      "tagline": "合成纤维 · 耐磨有弹性",
+      "definition": "锦纶是聚酰胺纤维的商品名，英文常称Nylon。它耐磨性突出，强度和弹性较好，常用于需要耐久的织物。它吸湿性高于涤纶，但耐日光性较差，久晒易发黄变脆。",
+      "features": [
+        "耐磨性突出，强度高",
+        "弹性较好，质地轻",
+        "耐日光性较差"
+      ],
+      "uses": "用于袜子、泳衣、户外服、绳索和箱包面料。",
+      "confusion": "锦纶与涤纶相比更耐磨、更柔韧；涤纶则更抗皱、耐晒，价格常更低。",
+      "exampleEn": "Nylon stockings are thin but strong.",
+      "exampleZh": "锦纶长袜很薄但很结实。",
+      "image": "nylon.webp"
+    },
+    {
+      "id": "acrylic",
+      "nameZh": "腈纶",
+      "nameEn": "Acrylic",
+      "pinyin": "jīng lún",
+      "category": "fiber",
+      "tagline": "合成纤维 · 蓬松似羊毛",
+      "definition": "腈纶是聚丙烯腈纤维的商品名。它的手感蓬松柔软，外观接近羊毛，保暖性较好且耐日晒。它吸湿性较差，容易起球和产生静电。",
+      "features": [
+        "蓬松柔软，似羊毛",
+        "保暖较好，耐日晒",
+        "吸湿差，易起球"
+      ],
+      "uses": "用于毛衣、毛毯、仿毛绒玩具和保暖内衣。",
+      "confusion": "腈纶常被称作人造羊毛，但成分是合成聚合物，不含羊毛蛋白。",
+      "exampleEn": "Acrylic yarn is used for sweaters.",
+      "exampleZh": "腈纶纱用于织毛衣。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "spandex",
+      "nameZh": "氨纶",
+      "nameEn": "Spandex",
+      "pinyin": "ān lún",
+      "category": "fiber",
+      "tagline": "弹性纤维 · 高伸长高回复",
+      "definition": "氨纶是聚氨酯弹性纤维，英文也称Elastane。它能大幅拉伸并在放松后回复，常少量混入面料提供弹力。它一般不单独织成服装面料，含量过高会影响透气和成本。",
+      "features": [
+        "伸长大，回复性好",
+        "少量加入即可增弹",
+        "怕高温和含氯漂白"
+      ],
+      "uses": "用于紧身裤、泳衣、内衣、袜子和弹力牛仔布。",
+      "confusion": "氨纶提供弹性，锦纶或涤纶常提供强度和外观；弹力面料通常是几者混纺。",
+      "exampleEn": "Spandex makes leggings stretchy.",
+      "exampleZh": "氨纶让紧身裤有弹性。",
+      "image": "spandex.webp"
+    },
+    {
+      "id": "viscose",
+      "nameZh": "粘胶纤维",
+      "nameEn": "Viscose",
+      "pinyin": "nián jiāo xiān wéi",
+      "category": "fiber",
+      "tagline": "再生纤维素纤维 · 柔软悬垂",
+      "definition": "粘胶纤维以木浆等天然纤维素为原料，经化学加工再生而成。它吸湿透气、染色鲜艳，织物柔软悬垂。缺点是湿强较低，洗涤后容易变形或缩水。",
+      "features": [
+        "吸湿透气，染色性好",
+        "柔软悬垂，手感滑",
+        "湿强低，易变形"
+      ],
+      "uses": "用于连衣裙、衬衫、里料和混纺面料。",
+      "confusion": "粘胶与棉同属纤维素类，但粘胶是再生纤维，湿强和耐洗性通常不如棉。",
+      "exampleEn": "Viscose fabric drapes beautifully.",
+      "exampleZh": "粘胶面料悬垂感很好。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "lyocell",
+      "nameZh": "莱赛尔",
+      "nameEn": "Lyocell",
+      "pinyin": "lái sài ěr",
+      "category": "fiber",
+      "tagline": "再生纤维素纤维 · 柔滑强韧",
+      "definition": "莱赛尔以木浆纤维素为原料，用溶剂纺丝工艺制成。它兼具柔软吸湿与较高强度，湿态下也较稳定。织物光滑悬垂，但摩擦后可能出现原纤化带来的绒面感。",
+      "features": [
+        "吸湿柔滑，悬垂好",
+        "干湿强度都较高",
+        "摩擦后可能起绒"
+      ],
+      "uses": "用于衬衫、裙装、牛仔面料和床品。",
+      "confusion": "莱赛尔与粘胶同为再生纤维素纤维，但莱赛尔湿强更高、工艺路线不同。",
+      "exampleEn": "Lyocell feels smooth against the skin.",
+      "exampleZh": "莱赛尔贴身感觉光滑。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "modal",
+      "nameZh": "莫代尔",
+      "nameEn": "Modal",
+      "pinyin": "mò dài ěr",
+      "category": "fiber",
+      "tagline": "再生纤维素纤维 · 柔软亲肤",
+      "definition": "莫代尔是高湿模量粘胶纤维的一种。它比普通粘胶更柔软，吸湿透气，湿态稳定性更好。织物贴身舒适，常与棉或氨纶混纺。",
+      "features": [
+        "柔软亲肤，吸湿好",
+        "湿态较稳定，不易变形",
+        "价格高于普通粘胶"
+      ],
+      "uses": "用于内衣、T恤、睡衣和贴身针织品。",
+      "confusion": "莫代尔不是棉的别名，而是再生纤维素纤维；它更滑软，棉更天然蓬松。",
+      "exampleEn": "Modal underwear is soft and breathable.",
+      "exampleZh": "莫代尔内衣柔软透气。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "acetate",
+      "nameZh": "醋酯纤维",
+      "nameEn": "Acetate",
+      "pinyin": "cù zhǐ xiān wéi",
+      "category": "fiber",
+      "tagline": "再生纤维 · 光泽似真丝",
+      "definition": "醋酯纤维由纤维素经乙酰化后纺制而成。它光泽柔和、手感滑爽，外观接近真丝。它的强度和耐热性一般，遇某些有机溶剂可能受损。",
+      "features": [
+        "光泽好，手感滑爽",
+        "悬垂性较好",
+        "强度和耐热性一般"
+      ],
+      "uses": "用于里料、礼服、围巾和烟用丝束等。",
+      "confusion": "醋酯纤维常作仿真丝里料，但成分不同于蚕丝，耐热和洗护要求也不同。",
+      "exampleEn": "Acetate lining feels like silk.",
+      "exampleZh": "醋酯里料摸起来像真丝。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "polypropylene",
+      "nameZh": "丙纶",
+      "nameEn": "Polypropylene",
+      "pinyin": "bǐng lún",
+      "category": "fiber",
+      "tagline": "合成纤维 · 轻质疏水",
+      "definition": "丙纶是聚丙烯纤维的商品名。它密度小、质地轻，几乎不吸水，导湿和快干表现突出。因染色困难、耐热性较低，服装中常以原液着色或功能用途为主。",
+      "features": [
+        "质地轻，疏水快干",
+        "耐化学腐蚀较好",
+        "染色难，耐热较低"
+      ],
+      "uses": "用于运动内衣、无纺布、绳索和土工布。",
+      "confusion": "丙纶与涤纶都快干，但丙纶更轻、更疏水，染色和耐热性更弱。",
+      "exampleEn": "Polypropylene fabric is light and dry.",
+      "exampleZh": "丙纶面料轻便干爽。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "aramid",
+      "nameZh": "芳纶",
+      "nameEn": "Aramid",
+      "pinyin": "fāng lún",
+      "category": "fiber",
+      "tagline": "高性能纤维 · 高强耐热",
+      "definition": "芳纶是芳香族聚酰胺纤维，代表产品有对位芳纶。它强度高、耐热阻燃，广泛用于防护领域。它的染色较难，长时间紫外线照射会使性能下降。",
+      "features": [
+        "强度高，耐热阻燃",
+        "耐冲击，尺寸稳定",
+        "染色难，怕紫外线"
+      ],
+      "uses": "用于防弹衣、消防服、轮胎帘子线和复合材料。",
+      "confusion": "芳纶与锦纶同属聚酰胺家族，但芳纶分子结构更刚性，耐热和强度高得多。",
+      "exampleEn": "Aramid fibers protect firefighters.",
+      "exampleZh": "芳纶纤维保护消防员。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "carbon_fiber",
+      "nameZh": "碳纤维",
+      "nameEn": "Carbon Fiber",
+      "pinyin": "tàn xiān wéi",
+      "category": "fiber",
+      "tagline": "高性能纤维 · 轻而极强",
+      "definition": "碳纤维主要由碳元素组成，通常以丝束形式使用。它重量轻、强度和刚度高，耐腐蚀、耐高温。多与树脂复合制成碳纤维增强复合材料，本身不适合做普通服装面料。",
+      "features": [
+        "轻质高强，刚度高",
+        "耐腐蚀，耐高温",
+        "脆性明显，成本高"
+      ],
+      "uses": "用于航空航天、汽车、自行车和运动器材。",
+      "confusion": "碳纤维织物常指碳纤维布或复合材料，不是可直接穿着的纺织面料。",
+      "exampleEn": "Carbon fiber makes bikes lighter.",
+      "exampleZh": "碳纤维让自行车更轻。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "glass_fiber",
+      "nameZh": "玻璃纤维",
+      "nameEn": "Glass Fiber",
+      "pinyin": "bō li xiān wéi",
+      "category": "fiber",
+      "tagline": "无机纤维 · 耐热绝缘",
+      "definition": "玻璃纤维由熔融玻璃拉制而成。它耐热、绝缘、强度较高且不易燃烧。但纤维脆、耐磨性差，接触皮肤可能引起刺痒。",
+      "features": [
+        "耐热阻燃，电绝缘",
+        "强度较高，耐腐蚀",
+        "脆而易断，刺痒皮肤"
+      ],
+      "uses": "用于复合材料、绝缘材料、过滤和建筑增强。",
+      "confusion": "玻璃纤维与碳纤维都用于复合材料，前者成本较低，后者更轻、刚度更高。",
+      "exampleEn": "Glass fiber reinforces plastic parts.",
+      "exampleZh": "玻璃纤维增强塑料部件。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "bamboo_fiber",
+      "nameZh": "竹纤维",
+      "nameEn": "Bamboo Fiber",
+      "pinyin": "zhú xiān wéi",
+      "category": "fiber",
+      "tagline": "竹源纤维 · 吸湿柔软",
+      "definition": "竹纤维泛指以竹材为原料制成的纤维，市售产品多为竹浆再生纤维素纤维。它吸湿透气、手感柔软，常用于贴身用品。购买时应看清成分标注，不能仅凭竹字判断工艺。",
+      "features": [
+        "吸湿透气，手感柔软",
+        "原料来源为竹材",
+        "需区分原竹与竹浆纤维"
+      ],
+      "uses": "用于毛巾、内衣、袜子和床品。",
+      "confusion": "竹浆粘胶与天然竹原纤维不同，前者本质是再生纤维素纤维。",
+      "exampleEn": "Bamboo fiber towels absorb water well.",
+      "exampleZh": "竹纤维毛巾吸水性好。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "hemp",
+      "nameZh": "大麻纤维",
+      "nameEn": "Hemp",
+      "pinyin": "dà má xiān wéi",
+      "category": "fiber",
+      "tagline": "天然麻纤维 · 强韧透气",
+      "definition": "大麻纤维取自工业大麻茎部的韧皮纤维。它强度高、吸湿透气，织物粗犷耐用。纤维较硬，常与棉等混纺改善手感。",
+      "features": [
+        "强度高，耐用透气",
+        "吸湿性好，不易霉变",
+        "手感偏硬，需混纺改善"
+      ],
+      "uses": "用于服装、帆布、绳索和家居纺织品。",
+      "confusion": "纺织用大麻纤维来自工业大麻的茎部，与毒品概念不同，合规产品有明确标准。",
+      "exampleEn": "Hemp fabric is strong and breathable.",
+      "exampleZh": "大麻纤维面料强韧透气。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "alpaca",
+      "nameZh": "羊驼毛",
+      "nameEn": "Alpaca",
+      "pinyin": "yáng tuó máo",
+      "category": "fiber",
+      "tagline": "特种动物毛 · 轻暖蓬松",
+      "definition": "羊驼毛来自羊驼的毛发，纤维中常有髓腔。它轻盈保暖、光泽柔和，毛感蓬松。它的弹性与耐磨性一般，价格高于普通羊毛。",
+      "features": [
+        "轻盈保暖，毛感蓬松",
+        "光泽柔和，色泽丰富",
+        "价格较高，弹性一般"
+      ],
+      "uses": "用于大衣、毛衣、围巾和毛毯。",
+      "confusion": "羊驼毛不是羊毛加驼毛，而是羊驼自身的毛发纤维。",
+      "exampleEn": "Alpaca wool is warm and light.",
+      "exampleZh": "羊驼毛保暖又轻盈。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "down",
+      "nameZh": "羽绒",
+      "nameEn": "Down",
+      "pinyin": "yǔ róng",
+      "category": "fiber",
+      "tagline": "天然填充料 · 蓬松保暖",
+      "definition": "羽绒是禽类绒朵和羽毛等组成的填充材料，以绒朵保暖效果最好。蓬松的绒朵能锁住静止空气，轻而保暖。它怕潮湿，洗后需充分干燥以恢复蓬松。",
+      "features": [
+        "轻盈蓬松，保暖好",
+        "可压缩，便于携带",
+        "怕潮，洗护要求高"
+      ],
+      "uses": "用于羽绒服、羽绒被和睡袋。",
+      "confusion": "羽绒含量看绒子含量等指标，羽毛多不等于更保暖，蓬松度也很重要。",
+      "exampleEn": "Down jackets are warm in cold weather.",
+      "exampleZh": "羽绒服在寒冷天气很保暖。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "staple_fiber",
+      "nameZh": "短纤维",
+      "nameEn": "Staple Fiber",
+      "pinyin": "duǎn xiān wéi",
+      "category": "fiber",
+      "tagline": "有限长度纤维 · 需纺成纱",
+      "definition": "短纤维是长度有限的纤维，如棉、羊毛和切断后的化纤短纤。它需要经纺纱加捻才能形成连续纱线。纤维长度会影响纱线强力、毛羽和织物手感。",
+      "features": [
+        "长度有限，需纺纱",
+        "可多种纤维混纺",
+        "长度影响纱线质量"
+      ],
+      "uses": "用于棉纱、毛纱和各类混纺纱线。",
+      "confusion": "短纤维与长丝相对：前者靠加捻抱合，后者本身连续不断。",
+      "exampleEn": "Cotton is a staple fiber.",
+      "exampleZh": "棉是一种短纤维。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "filament",
+      "nameZh": "长丝",
+      "nameEn": "Filament",
+      "pinyin": "cháng sī",
+      "category": "fiber",
+      "tagline": "连续长纤维 · 光滑少毛羽",
+      "definition": "长丝是长度连续的纤维，如蚕丝和化纤长丝。它可直接织造或经加捻、变形后使用。长丝织物表面光滑、毛羽少，但光泽和手感可通过加工调节。",
+      "features": [
+        "连续不断，表面光滑",
+        "毛羽少，强力利用率高",
+        "可加捻或变形加工"
+      ],
+      "uses": "用于丝绸、化纤面料、缝纫线和产业用丝。",
+      "confusion": "长丝不是一根很长的短纤维，而是连续成形的丝条；复丝由多根单丝组成。",
+      "exampleEn": "Silk filament is long and smooth.",
+      "exampleZh": "蚕丝长丝又长又光滑。",
+      "image": "cat_fiber.webp"
+    },
+    {
+      "id": "woven",
+      "nameZh": "梭织物",
+      "nameEn": "Woven Fabric",
+      "pinyin": "suō zhī wù",
+      "category": "fabric",
+      "tagline": "经纬交织 · 结构稳定",
+      "definition": "梭织物由经纱和纬纱按一定规律交织而成。它的结构稳定、不易变形，布边整齐。弹性通常小于针织物，裁剪时要分清经纬方向。",
+      "features": [
+        "经纬交织，结构稳定",
+        "不易变形，布面平整",
+        "弹性通常较小"
+      ],
+      "uses": "用于衬衫、西装、牛仔裤和床品。",
+      "confusion": "梭织靠经纬纱交织，针织靠线圈串套；前者更稳定，后者更易伸缩。",
+      "exampleEn": "Woven fabric is stable and crisp.",
+      "exampleZh": "梭织物结构稳定、挺括。",
+      "image": "woven.webp"
+    },
+    {
+      "id": "knitted",
+      "nameZh": "针织物",
+      "nameEn": "Knitted Fabric",
+      "pinyin": "zhēn zhī wù",
+      "category": "fabric",
+      "tagline": "线圈串套 · 柔软有弹性",
+      "definition": "针织物由纱线形成线圈并相互串套而成。它柔软贴身、伸缩性好，透气性通常较佳。缺点是尺寸稳定性较弱，线圈断裂时可能脱散。",
+      "features": [
+        "柔软贴身，弹性好",
+        "透气舒适，不易皱",
+        "易变形，可能脱散"
+      ],
+      "uses": "用于T恤、毛衣、内衣和运动服。",
+      "confusion": "针织不是用针缝的布，而是线圈结构；梭织则是经纬纱交织。",
+      "exampleEn": "Knitted fabric stretches easily.",
+      "exampleZh": "针织物很容易拉伸。",
+      "image": "knitted.webp"
+    },
+    {
+      "id": "plain_weave",
+      "nameZh": "平纹",
+      "nameEn": "Plain Weave",
+      "pinyin": "píng wén",
+      "category": "fabric",
+      "tagline": "最基础织纹 · 交织点多",
+      "definition": "平纹是经纬纱一上一下交替交织的组织。它交织点最多，布面平整、结构牢固。手感相对挺括，光泽通常不如缎纹明显。",
+      "features": [
+        "组织简单，布面平整",
+        "结构牢固，不易滑移",
+        "光泽较弱，手感挺"
+      ],
+      "uses": "用于府绸、帆布、平布和衬里。",
+      "confusion": "平纹、斜纹、缎纹是三原组织；平纹交织最频繁，缎纹浮长最长。",
+      "exampleEn": "Plain weave is the simplest weave.",
+      "exampleZh": "平纹是最简单的织物组织。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "twill",
+      "nameZh": "斜纹",
+      "nameEn": "Twill",
+      "pinyin": "xié wén",
+      "category": "fabric",
+      "tagline": "斜向纹路 · 厚实耐磨",
+      "definition": "斜纹组织的交织点呈斜线排列，布面有明显斜向纹路。它比平纹更柔软厚实，耐磨性较好。牛仔布和卡其布是常见斜纹织物。",
+      "features": [
+        "斜向纹路清晰",
+        "厚实耐磨，悬垂较好",
+        "结构不如平纹紧密"
+      ],
+      "uses": "用于牛仔布、卡其布、西装和工装。",
+      "confusion": "斜纹指织物组织，条纹指颜色或图案；斜纹布不一定有彩色条纹。",
+      "exampleEn": "Twill fabric shows diagonal lines.",
+      "exampleZh": "斜纹面料有斜向纹路。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "satin",
+      "nameZh": "缎纹",
+      "nameEn": "Satin",
+      "pinyin": "duàn wén",
+      "category": "fabric",
+      "tagline": "长浮长组织 · 光滑亮泽",
+      "definition": "缎纹组织的经纱或纬纱浮长较长，交织点少而分散。布面因此光滑明亮、手感柔滑。它容易勾丝和磨损，缝制时要注意滑移。",
+      "features": [
+        "表面光滑，光泽强",
+        "手感柔滑，悬垂好",
+        "易勾丝，易滑移"
+      ],
+      "uses": "用于礼服、睡衣、里料和床品。",
+      "confusion": "缎纹是组织名称，不等于真丝；涤纶也能织成缎纹面料。",
+      "exampleEn": "Satin shines under the light.",
+      "exampleZh": "缎纹面料在灯光下发亮。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "denim",
+      "nameZh": "牛仔布",
+      "nameEn": "Denim",
+      "pinyin": "niú zǎi bù",
+      "category": "fabric",
+      "tagline": "斜纹棉布 · 耐磨耐穿",
+      "definition": "牛仔布通常是经纱染色、纬纱本色的斜纹棉织物。经典蓝色来自靛蓝染经纱，穿着后会逐渐褪色形成独特效果。它厚实耐磨，如今也常加入氨纶做弹力牛仔。",
+      "features": [
+        "厚实耐磨，斜纹明显",
+        "经纱染色，越穿越有味道",
+        "传统款较硬挺"
+      ],
+      "uses": "用于牛仔裤、夹克、裙子和包袋。",
+      "confusion": "牛仔布是面料，牛仔裤是服装；并非所有蓝色斜纹布都是牛仔布。",
+      "exampleEn": "Denim jeans never go out of style.",
+      "exampleZh": "牛仔裤永远不过时。",
+      "image": "denim.webp"
+    },
+    {
+      "id": "chiffon",
+      "nameZh": "雪纺",
+      "nameEn": "Chiffon",
+      "pinyin": "xuě fǎng",
+      "category": "fabric",
+      "tagline": "轻薄纱织物 · 飘逸透光",
+      "definition": "雪纺是轻薄、半透明的平纹织物，表面有细微绉感。它质地飘逸、悬垂性好，常用于夏季和礼服。它较易勾丝，缝制和洗护都要轻柔。",
+      "features": [
+        "轻薄飘逸，半透明",
+        "悬垂性好，有绉感",
+        "易勾丝，需轻柔护理"
+      ],
+      "uses": "用于连衣裙、衬衫、围巾和礼服。",
+      "confusion": "雪纺不指定成分，真丝、涤纶等都可做雪纺；看成分不能只看名称。",
+      "exampleEn": "Chiffon dresses flow in the wind.",
+      "exampleZh": "雪纺裙在风中飘动。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "organza",
+      "nameZh": "欧根纱",
+      "nameEn": "Organza",
+      "pinyin": "ōu gēn shā",
+      "category": "fabric",
+      "tagline": "挺括透明纱 · 塑形感强",
+      "definition": "欧根纱是轻薄透明且挺括的纱织物。它能撑起裙摆和袖型，带来蓬松立体感。手感偏硬，边缘容易散边，缝制常需包边。",
+      "features": [
+        "透明轻盈，挺括塑形",
+        "适合做蓬松造型",
+        "手感硬，易散边"
+      ],
+      "uses": "用于婚纱、礼服、蓬蓬裙和装饰。",
+      "confusion": "欧根纱比雪纺更挺更透，雪纺更柔软垂顺。",
+      "exampleEn": "Organza makes the skirt puffy.",
+      "exampleZh": "欧根纱让裙摆蓬起来。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "lace",
+      "nameZh": "蕾丝",
+      "nameEn": "Lace",
+      "pinyin": "lěi sī",
+      "category": "fabric",
+      "tagline": "镂空花纹织物 · 精致装饰",
+      "definition": "蕾丝是带有镂空花纹的网状织物或编织品。它轻盈精致，常作装饰和拼接材料。现代蕾丝多用锦纶、涤纶等纤维，弹性款常含氨纶。",
+      "features": [
+        "镂空花纹，精致轻盈",
+        "装饰性强，透气",
+        "易勾挂，需小心洗护"
+      ],
+      "uses": "用于内衣、礼服、婚纱和家居装饰。",
+      "confusion": "蕾丝与网眼布都有孔洞，但蕾丝重在花纹图案，网眼布重在网状结构。",
+      "exampleEn": "Lace adds elegance to the dress.",
+      "exampleZh": "蕾丝让裙子更优雅。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "velvet",
+      "nameZh": "天鹅绒",
+      "nameEn": "Velvet",
+      "pinyin": "tiān é róng",
+      "category": "fabric",
+      "tagline": "短绒面织物 · 柔光细腻",
+      "definition": "天鹅绒表面有一层均匀短绒毛，光泽随光线角度变化。它手感柔软厚实，保暖性和高级感强。绒面怕压、易留痕，裁剪要注意绒毛方向。",
+      "features": [
+        "绒面细腻，光泽柔和",
+        "柔软厚实，保暖较好",
+        "怕压痕，方向性强"
+      ],
+      "uses": "用于礼服、外套、窗帘和沙发面料。",
+      "confusion": "天鹅绒与灯芯绒都有绒面，前者平整细腻，后者有纵向绒条。",
+      "exampleEn": "Velvet feels soft and luxurious.",
+      "exampleZh": "天鹅绒摸起来柔软华丽。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "corduroy",
+      "nameZh": "灯芯绒",
+      "nameEn": "Corduroy",
+      "pinyin": "dēng xīn róng",
+      "category": "fabric",
+      "tagline": "纵向绒条 · 厚实保暖",
+      "definition": "灯芯绒表面有纵向排列的绒条，形似灯芯。它厚实柔软、保暖耐磨，适合秋冬服装。绒条宽窄不同，风格和手感也不同。",
+      "features": [
+        "纵向绒条，辨识度高",
+        "厚实保暖，耐磨",
+        "易沾灰，绒面怕压"
+      ],
+      "uses": "用于裤子、夹克、裙子和童装。",
+      "confusion": "灯芯绒的条纹是绒条结构，不是印花条纹。",
+      "exampleEn": "Corduroy pants are warm for autumn.",
+      "exampleZh": "灯芯绒裤子适合秋天穿。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "tweed",
+      "nameZh": "粗花呢",
+      "nameEn": "Tweed",
+      "pinyin": "cū huā ní",
+      "category": "fabric",
+      "tagline": "粗纺毛织物 · 质朴耐穿",
+      "definition": "粗花呢是粗纺毛织物的代表，纱线较粗，布面有杂色和粗糙质感。它厚实保暖、风格复古耐穿。现代产品也可能混入化纤改善性能。",
+      "features": [
+        "粗糙质感，杂色效果",
+        "厚实保暖，耐穿",
+        "手感偏粗，重量较大"
+      ],
+      "uses": "用于大衣、西装、裙子和帽子。",
+      "confusion": "粗花呢重在粗纺毛感与杂色外观，不等同于所有格纹毛呢。",
+      "exampleEn": "Tweed jackets look classic.",
+      "exampleZh": "粗花呢夹克看起来很经典。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "jersey",
+      "nameZh": "汗布",
+      "nameEn": "Jersey",
+      "pinyin": "hàn bù",
+      "category": "fabric",
+      "tagline": "单面针织布 · 柔软贴身",
+      "definition": "汗布是常见的单面纬编针织布，布面一面呈线圈纵行、一面呈弧线。它柔软有弹性，吸湿透气。边缘容易卷边，尺寸稳定性一般。",
+      "features": [
+        "柔软贴身，弹性较好",
+        "吸湿透气，适合贴身",
+        "易卷边，易变形"
+      ],
+      "uses": "用于T恤、内衣、睡衣和运动衫。",
+      "confusion": "汗布是针织结构名称，不专指某种纤维；棉汗布和涤纶汗布性能差别大。",
+      "exampleEn": "Jersey is perfect for T-shirts.",
+      "exampleZh": "汗布非常适合做T恤。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "rib",
+      "nameZh": "罗纹布",
+      "nameEn": "Rib Fabric",
+      "pinyin": "luó wén bù",
+      "category": "fabric",
+      "tagline": "纵向凸条针织 · 横向弹性好",
+      "definition": "罗纹布由正面和反面线圈交替配置，形成纵向凸条。它横向弹性大、回复性好，不易卷边。常用于领口、袖口和贴身衣物。",
+      "features": [
+        "纵向凸条，横向弹力大",
+        "回复性好，不易卷边",
+        "纵向伸长较小"
+      ],
+      "uses": "用于领口袖口、内衣、毛衣下摆和紧身衣。",
+      "confusion": "罗纹布的凸条来自线圈结构，灯芯绒的绒条来自割绒，两者不同。",
+      "exampleEn": "Rib fabric is used for cuffs.",
+      "exampleZh": "罗纹布用于做袖口。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "fleece",
+      "nameZh": "摇粒绒",
+      "nameEn": "Fleece",
+      "pinyin": "yáo lì róng",
+      "category": "fabric",
+      "tagline": "抓绒织物 · 轻暖柔软",
+      "definition": "摇粒绒多为涤纶针织布经拉毛、摇粒等整理形成粒状绒面。它轻盈保暖、柔软快干，性价比高。缺点是易起球、易静电，防风性有限。",
+      "features": [
+        "轻盈保暖，柔软快干",
+        "价格亲民，易打理",
+        "易起球静电，怕火星"
+      ],
+      "uses": "用于抓绒衣、毯子、帽子和手套。",
+      "confusion": "摇粒绒不是羊毛绒，而是化纤抓绒面料；保暖靠绒层锁住空气。",
+      "exampleEn": "Fleece jackets are light and warm.",
+      "exampleZh": "摇粒绒外套轻便保暖。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "nonwoven",
+      "nameZh": "非织造布",
+      "nameEn": "Nonwoven",
+      "pinyin": "fēi zhī zào bù",
+      "category": "fabric",
+      "tagline": "纤维直接成布 · 用途广泛",
+      "definition": "非织造布不经纺纱织造，而是将纤维网通过机械、热或化学方法固结成布。它生产快、成本低，性能可按用途设计。耐用性和手感通常不如传统织物。",
+      "features": [
+        "无需织造，生产高效",
+        "可设计过滤、吸液等功能",
+        "强度和耐用性有限"
+      ],
+      "uses": "用于口罩、湿巾、医用防护、过滤和土工布。",
+      "confusion": "非织造布也叫无纺布，但它不是没有纤维，而是没有传统织造过程。",
+      "exampleEn": "Nonwoven fabric is used in masks.",
+      "exampleZh": "非织造布用于口罩。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "mesh",
+      "nameZh": "网眼布",
+      "nameEn": "Mesh",
+      "pinyin": "wǎng yǎn bù",
+      "category": "fabric",
+      "tagline": "网状孔眼织物 · 透气轻便",
+      "definition": "网眼布表面分布着规则孔眼，形成网状结构。它透气轻便、干燥快，常用于运动和功能服装。孔眼大小会影响透气、遮盖和强度。",
+      "features": [
+        "孔眼透气，质地轻",
+        "快干，适合运动",
+        "遮盖性弱，易勾挂"
+      ],
+      "uses": "用于运动服、鞋面、内衬和洗衣袋。",
+      "confusion": "网眼布重在功能孔眼，蕾丝重在花纹装饰，两者结构和用途不同。",
+      "exampleEn": "Mesh panels improve ventilation.",
+      "exampleZh": "网眼拼接能改善透气。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "canvas",
+      "nameZh": "帆布",
+      "nameEn": "Canvas",
+      "pinyin": "fān bù",
+      "category": "fabric",
+      "tagline": "厚重平纹布 · 结实耐磨",
+      "definition": "帆布是厚重结实的平纹织物，传统多为棉或麻。它耐磨、挺括，承重能力较好。现代帆布也常用涤纶或混纺以减轻重量、提高耐水性。",
+      "features": [
+        "厚重结实，耐磨",
+        "挺括有型，承重好",
+        "较硬，折痕明显"
+      ],
+      "uses": "用于帆布鞋、包袋、帐篷和画布。",
+      "confusion": "帆布是面料类型，不专指棉；成分不同，重量和耐水性差别很大。",
+      "exampleEn": "Canvas bags are sturdy and practical.",
+      "exampleZh": "帆布包结实又实用。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "poplin",
+      "nameZh": "府绸",
+      "nameEn": "Poplin",
+      "pinyin": "fǔ chóu",
+      "category": "fabric",
+      "tagline": "高密平纹棉布 · 细腻挺括",
+      "definition": "府绸是经密大于纬密的平纹织物，布面细腻并有细微横向凸纹。它挺括光滑、透气性好，是衬衫常用面料。优质府绸多为棉或棉混纺。",
+      "features": [
+        "布面细腻，挺括光滑",
+        "透气较好，适合衬衫",
+        "易皱，棉款需熨烫"
+      ],
+      "uses": "用于衬衫、裙装、风衣和床品。",
+      "confusion": "府绸不是丝绸，名称虽带绸，常见成分是棉。",
+      "exampleEn": "Poplin shirts look neat and crisp.",
+      "exampleZh": "府绸衬衫看起来整洁挺括。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "flannel",
+      "nameZh": "法兰绒",
+      "nameEn": "Flannel",
+      "pinyin": "fǎ lán róng",
+      "category": "fabric",
+      "tagline": "拉毛柔软织物 · 温暖亲肤",
+      "definition": "法兰绒表面经拉毛整理形成细绒，手感柔软温暖。它可以是毛织物，也可以是棉或化纤织物。绒面带来保暖感，但容易起球。",
+      "features": [
+        "表面细绒，柔软温暖",
+        "亲肤舒适，适合秋冬",
+        "易起球，沾灰"
+      ],
+      "uses": "用于衬衫、睡衣、毯子和床品。",
+      "confusion": "法兰绒指绒面风格，不保证含羊毛；购买时要看纤维成分。",
+      "exampleEn": "Flannel pajamas feel cozy.",
+      "exampleZh": "法兰绒睡衣穿着很舒适。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "seersucker",
+      "nameZh": "泡泡纱",
+      "nameEn": "Seersucker",
+      "pinyin": "pào pào shā",
+      "category": "fabric",
+      "tagline": "凹凸泡泡纹 · 清凉不贴身",
+      "definition": "泡泡纱布面有凹凸不平的泡泡状皱纹。它与皮肤接触面积小，夏季穿着清凉不贴身。皱纹本身是风格，洗后通常无需熨烫。",
+      "features": [
+        "凹凸纹理，清凉透气",
+        "不贴身，免熨烫感",
+        "外观休闲，正式感弱"
+      ],
+      "uses": "用于夏季衬衫、裙装和童装。",
+      "confusion": "泡泡纱的皱是织造或整理形成的结构，不是洗坏了的褶皱。",
+      "exampleEn": "Seersucker suits are great for summer.",
+      "exampleZh": "泡泡纱套装很适合夏天。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "jacquard",
+      "nameZh": "提花织物",
+      "nameEn": "Jacquard",
+      "pinyin": "tí huā zhī wù",
+      "category": "fabric",
+      "tagline": "织出花纹 · 图案立体",
+      "definition": "提花织物通过织造时控制经纱升降，直接在布面织出花纹。图案立体耐久，不易像印花那样脱落。织造复杂，成本通常高于普通平纹布。",
+      "features": [
+        "花纹织成，立体耐久",
+        "图案丰富，质感高级",
+        "工艺复杂，成本较高"
+      ],
+      "uses": "用于礼服、窗帘、沙发面料和领带。",
+      "confusion": "提花是织出图案，印花是把图案印到布面；翻看背面常能分辨。",
+      "exampleEn": "Jacquard patterns are woven into fabric.",
+      "exampleZh": "提花图案是织进面料里的。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "terry",
+      "nameZh": "毛巾布",
+      "nameEn": "Terry Cloth",
+      "pinyin": "máo jīn bù",
+      "category": "fabric",
+      "tagline": "毛圈织物 · 吸水性强",
+      "definition": "毛巾布表面布满毛圈，增大了与水的接触面积。它吸水性强、手感蓬松，多为棉质。毛圈易勾拉，洗涤时避免与带钩物品混洗。",
+      "features": [
+        "毛圈蓬松，吸水强",
+        "柔软亲肤，耐用",
+        "易勾丝，干得较慢"
+      ],
+      "uses": "用于毛巾、浴袍、汗衫和家居用品。",
+      "confusion": "毛巾布靠毛圈吸水，普通棉布靠纤维吸湿；毛圈结构是关键。",
+      "exampleEn": "Terry cloth absorbs water quickly.",
+      "exampleZh": "毛巾布吸水很快。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "interlining",
+      "nameZh": "衬布",
+      "nameEn": "Interlining",
+      "pinyin": "chèn bù",
+      "category": "fabric",
+      "tagline": "服装骨架 · 支撑塑形",
+      "definition": "衬布是加在服装面料内侧的辅助材料，起支撑、塑形和加固作用。常见有粘合衬和非粘合衬。它决定领子、门襟等部位的挺括程度。",
+      "features": [
+        "支撑塑形，加固部位",
+        "改善服装挺括度",
+        "选错会影响手感"
+      ],
+      "uses": "用于西装、衬衫领、门襟和包袋。",
+      "confusion": "衬布藏在面料与里料之间，里料是贴身可见的内层，两者作用不同。",
+      "exampleEn": "Interlining helps collars keep shape.",
+      "exampleZh": "衬布帮助领子保持形状。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "lining",
+      "nameZh": "里料",
+      "nameEn": "Lining",
+      "pinyin": "lǐ liào",
+      "category": "fabric",
+      "tagline": "服装内层 · 顺滑易穿脱",
+      "definition": "里料是服装内侧与身体或内衣接触的面料。它能减少摩擦、帮助穿脱，并遮盖内部缝份。好的里料应光滑透气、色牢度好。",
+      "features": [
+        "光滑顺滑，易穿脱",
+        "遮盖缝份，美观整洁",
+        "透气和色牢度重要"
+      ],
+      "uses": "用于外套、西装、裙子和包袋内层。",
+      "confusion": "里料不是衬布：里料可见且贴身，衬布主要负责支撑塑形。",
+      "exampleEn": "The lining makes the coat easy to wear.",
+      "exampleZh": "里料让外套更容易穿脱。",
+      "image": "cat_fabric.webp"
+    },
+    {
+      "id": "yarn",
+      "nameZh": "纱线",
+      "nameEn": "Yarn",
+      "pinyin": "shā xiàn",
+      "category": "craft",
+      "tagline": "纤维集合体 · 织布的原料",
+      "definition": "纱线由短纤维加捻抱合，或由长丝并合加捻形成。它是织造和针织的直接原料。纱线的粗细、捻度和均匀度会影响布面质量。",
+      "features": [
+        "连接纤维与织物",
+        "粗细捻度可调",
+        "质量影响布面效果"
+      ],
+      "uses": "用于织布、针织、刺绣和缝纫。",
+      "confusion": "纱线是原料，织物是成品；一根纱可由许多短纤维或多根长丝组成。",
+      "exampleEn": "Yarn is woven into fabric.",
+      "exampleZh": "纱线被织成面料。",
+      "image": "yarn.webp"
+    },
+    {
+      "id": "spinning",
+      "nameZh": "纺纱",
+      "nameEn": "Spinning",
+      "pinyin": "fǎng shā",
+      "category": "craft",
+      "tagline": "把纤维纺成纱 · 加捻抱合",
+      "definition": "纺纱是将短纤维梳理、牵伸并加捻形成纱线的过程。它让松散纤维获得连续性和强力。常见方法有环锭纺、气流纺等。",
+      "features": [
+        "使纤维成纱，获得强力",
+        "可控制纱线粗细",
+        "工艺影响毛羽手感"
+      ],
+      "uses": "用于棉纱、毛纱和混纺纱生产。",
+      "confusion": "纺纱针对短纤维，长丝生产叫纺丝，两者原料形态不同。",
+      "exampleEn": "Spinning turns fibers into yarn.",
+      "exampleZh": "纺纱把纤维变成纱线。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "carding",
+      "nameZh": "梳棉",
+      "nameEn": "Carding",
+      "pinyin": "shū mián",
+      "category": "craft",
+      "tagline": "梳理纤维 · 除杂成条",
+      "definition": "梳棉是棉纺中梳理纤维、去除杂质和短绒并形成棉条的工序。它使纤维初步平行顺直。梳棉质量会影响纱线条干和杂质含量。",
+      "features": [
+        "梳理纤维，去除杂质",
+        "形成棉条，便于牵伸",
+        "影响纱线均匀度"
+      ],
+      "uses": "用于棉纺和部分短纤维纺纱流程。",
+      "confusion": "梳棉是纺纱前道工序，不是把成品棉布梳一遍。",
+      "exampleEn": "Carding cleans and aligns cotton fibers.",
+      "exampleZh": "梳棉清洁并理顺棉纤维。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "weaving",
+      "nameZh": "织造",
+      "nameEn": "Weaving",
+      "pinyin": "zhī zào",
+      "category": "craft",
+      "tagline": "经纬交织成布 · 梭织核心",
+      "definition": "织造是将经纱和纬纱按组织规律交织成织物的过程。现代织机有喷气、剑杆、片梭等类型。织造决定布的组织、密度和幅宽。",
+      "features": [
+        "经纬交织，形成织物",
+        "可织平纹斜纹缎纹",
+        "效率和质量受织机影响"
+      ],
+      "uses": "用于生产梭织面料。",
+      "confusion": "织造多指梭织，针织是线圈成圈，两者成布原理不同。",
+      "exampleEn": "Weaving interlaces warp and weft yarns.",
+      "exampleZh": "织造使经纱和纬纱交织。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "warping",
+      "nameZh": "整经",
+      "nameEn": "Warping",
+      "pinyin": "zhěng jīng",
+      "category": "craft",
+      "tagline": "排列经纱 · 织造前准备",
+      "definition": "整经是把一定根数的经纱按规定长度和幅宽平行卷绕到经轴上的工序。它保证经纱张力均匀、排列整齐。整经不良会导致织造断头和布面条纹。",
+      "features": [
+        "经纱平行排列，张力均匀",
+        "为织造做准备",
+        "影响织造效率"
+      ],
+      "uses": "用于梭织经纱准备。",
+      "confusion": "整经处理经纱，纬纱一般不经整经；经纬方向不能混淆。",
+      "exampleEn": "Warping prepares yarns for weaving.",
+      "exampleZh": "整经为织造准备经纱。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "sizing",
+      "nameZh": "上浆",
+      "nameEn": "Sizing",
+      "pinyin": "shàng jiāng",
+      "category": "craft",
+      "tagline": "给经纱上浆 · 减少断头",
+      "definition": "上浆是在经纱表面涂覆浆料形成保护膜的工序。它能提高经纱耐磨性和强力，减少织造断头。织成布后通常要退浆，以免影响手感和染色。",
+      "features": [
+        "保护经纱，减少断头",
+        "提高织造效率",
+        "织后需退浆处理"
+      ],
+      "uses": "用于棉、涤棉等经纱织造准备。",
+      "confusion": "上浆是织前保护，涂层是布面功能整理，目的和阶段不同。",
+      "exampleEn": "Sizing protects warp yarns during weaving.",
+      "exampleZh": "上浆在织造时保护经纱。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "dyeing",
+      "nameZh": "染色",
+      "nameEn": "Dyeing",
+      "pinyin": "rǎn sè",
+      "category": "craft",
+      "tagline": "给纤维纱线织物上色",
+      "definition": "染色是使染料与纤维结合、赋予纺织品颜色的过程。可以在纤维、纱线、织物或成衣阶段进行。染料选择要与纤维成分匹配，才能获得色牢度。",
+      "features": [
+        "赋予颜色，可整批均匀上色",
+        "阶段灵活，工艺多样",
+        "需匹配纤维与染料"
+      ],
+      "uses": "用于服装面料、纱线和成衣着色。",
+      "confusion": "染色是整体上色，印花是局部形成图案；先染后织与先织后染效果不同。",
+      "exampleEn": "Dyeing gives fabric its color.",
+      "exampleZh": "染色赋予面料颜色。",
+      "image": "dyeing.webp"
+    },
+    {
+      "id": "printing",
+      "nameZh": "印花",
+      "nameEn": "Printing",
+      "pinyin": "yìn huā",
+      "category": "craft",
+      "tagline": "在布面印图案 · 局部着色",
+      "definition": "印花是将染料或颜料按图案局部施加到织物表面的工艺。它能形成丰富多彩的花纹。常见方式有筛网印花、滚筒印花和数码印花。",
+      "features": [
+        "图案丰富，色彩多样",
+        "局部着色，设计灵活",
+        "手感和牢度因工艺而异"
+      ],
+      "uses": "用于服装、家纺和装饰面料。",
+      "confusion": "印花图案在表面，提花图案织在结构里；背面清晰度常不同。",
+      "exampleEn": "Printing adds patterns to fabric.",
+      "exampleZh": "印花为面料增添图案。",
+      "image": "printing.webp"
+    },
+    {
+      "id": "finishing",
+      "nameZh": "后整理",
+      "nameEn": "Finishing",
+      "pinyin": "hòu zhěng lǐ",
+      "category": "craft",
+      "tagline": "改善外观性能 · 染整末段",
+      "definition": "后整理是织物染色或印花后改善外观、手感和性能的加工总称。包括柔软、抗皱、防水、阻燃等整理。它决定面料最终的使用体验。",
+      "features": [
+        "改善手感外观",
+        "赋予功能性能",
+        "种类多，需按用途选择"
+      ],
+      "uses": "用于服装面料的功能和手感加工。",
+      "confusion": "后整理是总称，丝光、预缩、起绒等都是具体整理方法。",
+      "exampleEn": "Finishing improves fabric performance.",
+      "exampleZh": "后整理提升面料性能。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "bleaching",
+      "nameZh": "漂白",
+      "nameEn": "Bleaching",
+      "pinyin": "piǎo bái",
+      "category": "craft",
+      "tagline": "去除色素 · 提高白度",
+      "definition": "漂白是用化学方法去除纤维中天然色素和杂质、提高白度的工序。棉织物常用过氧化氢漂白。漂白过度会损伤纤维强力。",
+      "features": [
+        "提高白度，利于染色",
+        "去除天然色素",
+        "过度会损伤强力"
+      ],
+      "uses": "用于白布生产和浅色染色前处理。",
+      "confusion": "漂白是去色素变白，增白是靠荧光增白剂增亮，两者原理不同。",
+      "exampleEn": "Bleaching makes cotton whiter.",
+      "exampleZh": "漂白使棉布更白。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "scouring",
+      "nameZh": "精练",
+      "nameEn": "Scouring",
+      "pinyin": "jīng liàn",
+      "category": "craft",
+      "tagline": "去除杂质 · 提高吸水性",
+      "definition": "精练是去除棉纤维中蜡质、果胶等天然杂质的前处理工序。它能提高织物吸水性和染色均匀性。精练不充分会导致染花和拒水。",
+      "features": [
+        "去除蜡质果胶",
+        "提高吸水与染色性",
+        "为漂白染色打基础"
+      ],
+      "uses": "用于棉织物染整前处理。",
+      "confusion": "精练重在去杂，漂白重在去色素；两者常连在一起但目的不同。",
+      "exampleEn": "Scouring removes impurities from cotton.",
+      "exampleZh": "精练去除棉中的杂质。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "mercerizing",
+      "nameZh": "丝光",
+      "nameEn": "Mercerizing",
+      "pinyin": "sī guāng",
+      "category": "craft",
+      "tagline": "浓碱处理棉 · 增光增强",
+      "definition": "丝光是棉纱或棉织物在张力下经浓碱处理再洗净的工艺。它能提高光泽、强力和染料吸收能力。丝光棉布面更光洁，颜色更鲜艳。",
+      "features": [
+        "提高光泽和强力",
+        "染色更鲜艳均匀",
+        "改善尺寸稳定性"
+      ],
+      "uses": "用于高档棉衬衫、T恤和床品。",
+      "confusion": "丝光不是涂上丝，而是碱处理改变棉纤维结构。",
+      "exampleEn": "Mercerizing makes cotton shiny and strong.",
+      "exampleZh": "丝光使棉更亮更强。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "sanforizing",
+      "nameZh": "预缩整理",
+      "nameEn": "Sanforizing",
+      "pinyin": "yù suō zhěng lǐ",
+      "category": "craft",
+      "tagline": "预先缩水 · 减少洗后变形",
+      "definition": "预缩整理通过机械压缩等方式让织物预先收缩。它能降低成衣洗涤后的缩水率。纯棉织物尤其需要预缩处理。",
+      "features": [
+        "降低洗后缩水",
+        "保持服装尺寸",
+        "多用于棉织物"
+      ],
+      "uses": "用于棉布、牛仔布和衬衫面料。",
+      "confusion": "预缩是工厂预先处理，缩水率是检测结果；处理好不等于完全不缩。",
+      "exampleEn": "Sanforizing reduces fabric shrinkage.",
+      "exampleZh": "预缩整理减少面料缩水。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "singeing",
+      "nameZh": "烧毛",
+      "nameEn": "Singeing",
+      "pinyin": "shāo máo",
+      "category": "craft",
+      "tagline": "烧去表面绒毛 · 布面光洁",
+      "definition": "烧毛是让织物快速通过火焰或热表面，烧去表面茸毛的工序。它使布面光洁、纹路清晰，并减少起球。控制不当会损伤织物。",
+      "features": [
+        "去除茸毛，布面光洁",
+        "纹路清晰，减少起球",
+        "需控制温度速度"
+      ],
+      "uses": "用于棉布、涤棉布染整前处理。",
+      "confusion": "烧毛处理表面茸毛，起绒则故意拉出绒毛，目的正好相反。",
+      "exampleEn": "Singeing removes surface fuzz.",
+      "exampleZh": "烧毛去除表面绒毛。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "raising",
+      "nameZh": "起绒",
+      "nameEn": "Raising",
+      "pinyin": "qǐ róng",
+      "category": "craft",
+      "tagline": "拉出绒毛 · 柔软保暖",
+      "definition": "起绒是用针布等工具把织物表面纤维拉出形成绒层的整理。它使面料柔软保暖，如法兰绒和抓绒。起绒过度会降低强力和耐磨性。",
+      "features": [
+        "形成绒层，柔软保暖",
+        "改善手感和厚度",
+        "过度会伤强力"
+      ],
+      "uses": "用于法兰绒、摇粒绒和保暖面料。",
+      "confusion": "起绒是拉出纤维成绒，植绒是把短绒粘到基布上，方法不同。",
+      "exampleEn": "Raising creates a soft fuzzy surface.",
+      "exampleZh": "起绒形成柔软的绒面。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "embroidery",
+      "nameZh": "刺绣",
+      "nameEn": "Embroidery",
+      "pinyin": "cì xiù",
+      "category": "craft",
+      "tagline": "针线绣图案 · 立体装饰",
+      "definition": "刺绣是用针线在织物上绣出图案的装饰工艺。它图案立体、质感丰富，可手工或机绣。绣线和底布搭配会影响平整度。",
+      "features": [
+        "图案立体，质感丰富",
+        "装饰性强，可定制",
+        "成本高于印花"
+      ],
+      "uses": "用于服装、家纺、徽章和工艺品。",
+      "confusion": "刺绣是线迹构成图案，印花是颜料或染料构成图案。",
+      "exampleEn": "Embroidery decorates clothes with thread.",
+      "exampleZh": "刺绣用线装饰服装。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "quilting",
+      "nameZh": "绗缝",
+      "nameEn": "Quilting",
+      "pinyin": "háng féng",
+      "category": "craft",
+      "tagline": "多层缝合 · 固定填充",
+      "definition": "绗缝是将面料、填充层和里料按图案缝合在一起的工艺。它能固定填充物，防止移位结团。绗缝线迹也形成装饰纹理。",
+      "features": [
+        "固定填充，不易移位",
+        "形成立体纹理",
+        "保暖层更均匀"
+      ],
+      "uses": "用于羽绒服、棉服、被子和床垫。",
+      "confusion": "绗缝是多层缝合，普通缝纫多是拼接裁片；前者重在固定填充。",
+      "exampleEn": "Quilting keeps the filling in place.",
+      "exampleZh": "绗缝使填充物保持原位。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "laminating",
+      "nameZh": "复合",
+      "nameEn": "Laminating",
+      "pinyin": "fù hé",
+      "category": "craft",
+      "tagline": "多层贴合 · 功能叠加",
+      "definition": "复合是将两层或多层材料通过胶粘、热熔等方式贴合的工艺。它能把防水膜、面料和里布结合成一体。复合面料兼具防护与舒适，但透气性需平衡。",
+      "features": [
+        "多层结合，功能叠加",
+        "可防水防风保暖",
+        "透气与手感需平衡"
+      ],
+      "uses": "用于冲锋衣、软壳衣和功能面料。",
+      "confusion": "复合是层与层贴合，涂层是表面涂覆一层材料，结构不同。",
+      "exampleEn": "Laminating bonds layers together.",
+      "exampleZh": "复合将多层材料粘合在一起。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "coating",
+      "nameZh": "涂层",
+      "nameEn": "Coating",
+      "pinyin": "tú céng",
+      "category": "craft",
+      "tagline": "表面涂覆 · 防水防风",
+      "definition": "涂层是在织物表面涂覆高分子材料形成薄膜的整理。它可赋予防水、防风、阻燃等功能。涂层可能影响透气和手感，老化后会脱落。",
+      "features": [
+        "防水防风，功能明确",
+        "工艺成熟，成本可控",
+        "影响透气，可能老化"
+      ],
+      "uses": "用于雨衣、帐篷、箱包和防护服。",
+      "confusion": "涂层在表面成膜，复合是多层贴合；防水透湿效果需看具体结构。",
+      "exampleEn": "Coating makes fabric waterproof.",
+      "exampleZh": "涂层使面料防水。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "heat_setting",
+      "nameZh": "热定形",
+      "nameEn": "Heat Setting",
+      "pinyin": "rè dìng xíng",
+      "category": "craft",
+      "tagline": "高温定形 · 稳定尺寸",
+      "definition": "热定形是对合成纤维织物加热并冷却，使其尺寸和形态稳定的工艺。它能减少后续缩水和变形。温度要适合纤维，太高会损伤或泛黄。",
+      "features": [
+        "稳定尺寸形态",
+        "减少缩水变形",
+        "多用于合成纤维"
+      ],
+      "uses": "用于涤纶、锦纶面料和针织物定形。",
+      "confusion": "热定形靠热量稳定结构，预缩靠机械压缩，两者对象和原理不同。",
+      "exampleEn": "Heat setting stabilizes synthetic fabrics.",
+      "exampleZh": "热定形稳定合成纤维面料。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "stone_wash",
+      "nameZh": "石磨水洗",
+      "nameEn": "Stone Wash",
+      "pinyin": "shí mó shuǐ xǐ",
+      "category": "craft",
+      "tagline": "石磨做旧 · 柔软褪色",
+      "definition": "石磨水洗是在水洗中加入浮石等磨料摩擦牛仔服装的工艺。它使面料柔软并产生褪色做旧效果。磨洗过度会降低强力。",
+      "features": [
+        "做旧褪色，风格复古",
+        "手感更柔软",
+        "过度会损伤面料"
+      ],
+      "uses": "用于牛仔裤、牛仔夹克等成衣。",
+      "confusion": "石磨水洗是成衣后处理，不是织布前的染色；效果每件略有差异。",
+      "exampleEn": "Stone wash gives jeans a faded look.",
+      "exampleZh": "石磨水洗让牛仔裤有褪色感。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "garment_dye",
+      "nameZh": "成衣染色",
+      "nameEn": "Garment Dyeing",
+      "pinyin": "chéng yī rǎn sè",
+      "category": "craft",
+      "tagline": "做成衣服再染 · 风格自然",
+      "definition": "成衣染色是先缝制成服装，再整体染色的工艺。它颜色有自然旧感，适合小批量多色生产。缝线和辅料耐染性不同，可能出现色差。",
+      "features": [
+        "先做衣后染色",
+        "颜色自然，灵活多色",
+        "辅料可能有色差"
+      ],
+      "uses": "用于T恤、休闲裤和针织服装。",
+      "confusion": "成衣染色与面料染色顺序相反，前者更灵活但尺寸控制更难。",
+      "exampleEn": "Garment dyeing colors finished clothes.",
+      "exampleZh": "成衣染色给做好的衣服上色。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "digital_print",
+      "nameZh": "数码印花",
+      "nameEn": "Digital Printing",
+      "pinyin": "shù mǎ yìn huā",
+      "category": "craft",
+      "tagline": "喷墨印花 · 小批量灵活",
+      "definition": "数码印花用喷墨设备将墨水直接喷到织物上形成图案。它无需制版，适合小批量和复杂图案。成本和色牢度与墨水、面料和后处理有关。",
+      "features": [
+        "无需制版，图案灵活",
+        "适合小批量定制",
+        "色彩细腻，渐变好"
+      ],
+      "uses": "用于服装、家纺和个性化定制。",
+      "confusion": "数码印花像打印机喷墨，传统印花靠版网转移染料。",
+      "exampleEn": "Digital printing suits small orders.",
+      "exampleZh": "数码印花适合小批量订单。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "flocking",
+      "nameZh": "植绒",
+      "nameEn": "Flocking",
+      "pinyin": "zhí róng",
+      "category": "craft",
+      "tagline": "粘贴短绒 · 丝绒质感",
+      "definition": "植绒是将短纤维绒毛通过静电等方式垂直粘附到基布表面的工艺。它形成均匀丝绒质感和图案。耐磨和耐洗性取决于胶粘剂质量。",
+      "features": [
+        "丝绒质感，图案清晰",
+        "绒毛直立，手感柔",
+        "耐磨性看胶粘质量"
+      ],
+      "uses": "用于装饰面料、包装、服装图案和家居。",
+      "confusion": "植绒是外加短绒粘贴，起绒是拉出织物自身纤维。",
+      "exampleEn": "Flocking creates a velvet-like surface.",
+      "exampleZh": "植绒形成类似天鹅绒的表面。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "bonding",
+      "nameZh": "粘合",
+      "nameEn": "Bonding",
+      "pinyin": "zhān hé",
+      "category": "craft",
+      "tagline": "胶粘连接 · 无针脚拼接",
+      "definition": "粘合是用胶粘剂或热熔膜连接材料的方法。在服装中可用于无缝拼接、贴合衬和装饰。它表面平整，但耐洗和耐热性要验证。",
+      "features": [
+        "无针脚，表面平整",
+        "适合功能服装拼接",
+        "耐洗耐热需验证"
+      ],
+      "uses": "用于无缝内衣、冲锋衣压胶和衬布粘合。",
+      "confusion": "粘合靠胶连接，缝合靠线连接；两者强力和耐久评价方法不同。",
+      "exampleEn": "Bonding joins fabric without stitches.",
+      "exampleZh": "粘合不用针脚连接面料。",
+      "image": "cat_craft.webp"
+    },
+    {
+      "id": "moisture_regain",
+      "nameZh": "回潮率",
+      "nameEn": "Moisture Regain",
+      "pinyin": "huí cháo lǜ",
+      "category": "testing",
+      "tagline": "吸湿程度 · 干重为基准",
+      "definition": "回潮率是纺织材料中水分重量与干燥重量之比，常用百分数表示。它反映纤维吸湿能力，棉的公定回潮率通常为8.5%。回潮率会影响重量结算和性能测试结果。",
+      "features": [
+        "以干燥重量为基准",
+        "反映吸湿能力",
+        "影响计重与测试"
+      ],
+      "uses": "用于纤维贸易计重、质量检验和性能测试。",
+      "confusion": "回潮率以干重为分母，含水率以湿重为分母；同一材料回潮率数值大于含水率。",
+      "exampleEn": "Moisture regain affects fabric weight.",
+      "exampleZh": "回潮率影响面料重量。",
+      "image": "moisture_regain.webp"
+    },
+    {
+      "id": "tensile_strength",
+      "nameZh": "拉伸强力",
+      "nameEn": "Tensile Strength",
+      "pinyin": "lā shēn qiáng lì",
+      "category": "testing",
+      "tagline": "拉断所需力 · 强力指标",
+      "definition": "拉伸强力是试样被拉伸至断裂时承受的最大力。它反映纱线或织物抵抗拉伸破坏的能力。测试结果与试样尺寸、方向和速度有关。",
+      "features": [
+        "衡量抗拉断能力",
+        "分经向纬向等方向",
+        "受测试条件影响"
+      ],
+      "uses": "用于纱线、织物和服装强力检验。",
+      "confusion": "拉伸强力是力值，拉伸强度常与截面积相关；报告时要看清单位。",
+      "exampleEn": "Tensile strength shows how strong fabric is.",
+      "exampleZh": "拉伸强力显示面料有多结实。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "tear_strength",
+      "nameZh": "撕破强力",
+      "nameEn": "Tear Strength",
+      "pinyin": "sī pò qiáng lì",
+      "category": "testing",
+      "tagline": "抵抗撕裂 · 缺口扩展力",
+      "definition": "撕破强力是织物已有切口时，继续撕裂所需的力。它模拟衣服被勾住后裂口扩大的情况。组织、纱线滑动能力都会影响结果。",
+      "features": [
+        "衡量抗撕裂扩展",
+        "模拟勾破场景",
+        "受组织结构影响"
+      ],
+      "uses": "用于服装、帐篷和产业用织物检验。",
+      "confusion": "拉伸强力是整体拉断，撕破强力是缺口继续撕开，两者不能互相替代。",
+      "exampleEn": "Tear strength matters for outdoor gear.",
+      "exampleZh": "撕破强力对户外装备很重要。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "color_fastness",
+      "nameZh": "色牢度",
+      "nameEn": "Color Fastness",
+      "pinyin": "sè láo dù",
+      "category": "testing",
+      "tagline": "颜色耐久性 · 不易掉色",
+      "definition": "色牢度是纺织品颜色在洗涤、摩擦、日晒等作用下保持不变的能力。常用等级评定，等级越高越不易褪色沾色。不同项目如耐洗、耐摩擦要分别测试。",
+      "features": [
+        "等级越高越牢固",
+        "分耐洗耐摩擦等项目",
+        "关系到掉色沾色"
+      ],
+      "uses": "用于服装、家纺质量检验和标签标识。",
+      "confusion": "色牢度不是颜色深浅，深色不一定牢度差，浅色也不一定牢度好。",
+      "exampleEn": "Color fastness prevents fading.",
+      "exampleZh": "色牢度防止褪色。",
+      "image": "color_fastness.webp"
+    },
+    {
+      "id": "pilling",
+      "nameZh": "起毛起球",
+      "nameEn": "Pilling",
+      "pinyin": "qǐ máo qǐ qiú",
+      "category": "testing",
+      "tagline": "表面起球 · 影响外观",
+      "definition": "起毛起球是织物摩擦后表面纤维纠缠成小球的现象。它影响外观和手感，化纤混纺织物较常见。纤维强力、纱线结构和整理都会影响起球程度。",
+      "features": [
+        "摩擦后形成小球",
+        "影响外观手感",
+        "与纤维纱线有关"
+      ],
+      "uses": "用于毛衣、T恤和床品外观质量评价。",
+      "confusion": "起毛是纤维露出表面，起球是纤维纠缠成球；起球通常经历起毛阶段。",
+      "exampleEn": "Pilling makes sweaters look old.",
+      "exampleZh": "起毛起球让毛衣显得旧。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "shrinkage",
+      "nameZh": "缩水率",
+      "nameEn": "Shrinkage",
+      "pinyin": "suō shuǐ lǜ",
+      "category": "testing",
+      "tagline": "洗后尺寸变化 · 百分数表示",
+      "definition": "缩水率是织物或服装洗涤干燥后尺寸变化的百分数。它分经向、纬向或长宽方向。棉、粘胶等纤维织物更要注意缩水控制。",
+      "features": [
+        "洗后尺寸变化率",
+        "分方向测量",
+        "影响服装合体度"
+      ],
+      "uses": "用于服装尺寸稳定性和面料检验。",
+      "confusion": "缩水率负值常表示收缩，正值可能表示伸长，要看标准定义。",
+      "exampleEn": "Shrinkage can make clothes smaller.",
+      "exampleZh": "缩水会让衣服变小。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "abrasion_resistance",
+      "nameZh": "耐磨性",
+      "nameEn": "Abrasion Resistance",
+      "pinyin": "nài mó xìng",
+      "category": "testing",
+      "tagline": "抵抗磨损 · 耐用程度",
+      "definition": "耐磨性是织物抵抗摩擦磨损的能力。它决定服装、沙发面料等使用寿命。测试常以摩擦次数或外观变化评价。",
+      "features": [
+        "衡量抗摩擦能力",
+        "关系到使用寿命",
+        "以次数或外观评价"
+      ],
+      "uses": "用于工装、家具面料和鞋面检验。",
+      "confusion": "耐磨不等于强力高，表面耐磨和整体拉断是不同性能。",
+      "exampleEn": "Abrasion resistance extends fabric life.",
+      "exampleZh": "耐磨性延长面料寿命。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "air_permeability",
+      "nameZh": "透气性",
+      "nameEn": "Air Permeability",
+      "pinyin": "tòu qì xìng",
+      "category": "testing",
+      "tagline": "空气透过能力 · 影响闷热感",
+      "definition": "透气性是空气透过织物的能力，常用透气率表示。它影响服装闷热感和舒适性。织物孔隙、厚度和涂层都会改变透气性。",
+      "features": [
+        "空气透过织物",
+        "影响穿着闷热感",
+        "受孔隙厚度影响"
+      ],
+      "uses": "用于夏季服装、口罩和功能面料评价。",
+      "confusion": "透气性是空气通过，透湿性是水蒸气通过；防水面料两者要分开看。",
+      "exampleEn": "Air permeability keeps clothes comfortable.",
+      "exampleZh": "透气性让衣服穿着舒适。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "water_vapor_permeability",
+      "nameZh": "透湿性",
+      "nameEn": "Water Vapor Permeability",
+      "pinyin": "tòu shī xìng",
+      "category": "testing",
+      "tagline": "水蒸气透过 · 排汗关键",
+      "definition": "透湿性是水蒸气透过织物的能力。它关系到汗气排出和穿着干爽感。防水透湿面料要在阻挡液态水的同时让水蒸气通过。",
+      "features": [
+        "水蒸气透过织物",
+        "影响排汗干爽感",
+        "防水透湿的关键指标"
+      ],
+      "uses": "用于冲锋衣、运动服和防护服评价。",
+      "confusion": "透湿不是透水，好的防水透湿面料应透气态水而不透液态水。",
+      "exampleEn": "Water vapor permeability helps sweat escape.",
+      "exampleZh": "透湿性帮助汗气排出。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "formaldehyde",
+      "nameZh": "甲醛含量",
+      "nameEn": "Formaldehyde Content",
+      "pinyin": "jiǎ quán hán liàng",
+      "category": "testing",
+      "tagline": "安全指标 · 限量控制",
+      "definition": "甲醛含量是纺织品中可释放甲醛的量，是重要的安全指标。它可能来自抗皱等整理助剂。婴幼儿和直接接触皮肤产品要求更严格。",
+      "features": [
+        "安全限量指标",
+        "可能来自整理助剂",
+        "贴身产品要求严"
+      ],
+      "uses": "用于服装安全质量检验。",
+      "confusion": "甲醛含量测的是可释放量，不能仅凭气味判断是否超标。",
+      "exampleEn": "Formaldehyde content must meet safety limits.",
+      "exampleZh": "甲醛含量必须符合安全限量。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "ph_value",
+      "nameZh": "pH值",
+      "nameEn": "pH Value",
+      "pinyin": "pH zhí",
+      "category": "testing",
+      "tagline": "酸碱程度 · 贴身安全",
+      "definition": "pH值表示纺织品水萃取液的酸碱程度。过酸或过碱可能刺激皮肤。染整后水洗不充分是pH异常的常见原因。",
+      "features": [
+        "表示酸碱程度",
+        "过高过低刺激皮肤",
+        "与染整水洗有关"
+      ],
+      "uses": "用于服装安全和生态纺织品检验。",
+      "confusion": "pH值测的是萃取液酸碱性，不是面料本身像液体一样有pH。",
+      "exampleEn": "The pH value should be skin-friendly.",
+      "exampleZh": "pH值应亲肤友好。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "azo_dyes",
+      "nameZh": "可分解致癌芳香胺染料",
+      "nameEn": "Azo Dyes",
+      "pinyin": "kě fēn jiě zhì ái fāng xiāng àn rǎn liào",
+      "category": "testing",
+      "tagline": "禁用染料 · 安全红线",
+      "definition": "可分解致癌芳香胺染料是某些偶氮染料分解后可能释放致癌芳香胺的一类染料。法规严格限制其在纺织品中的使用。它是服装安全检验的重要项目。",
+      "features": [
+        "法规严格限制",
+        "分解可能释放有害物",
+        "安全检验重点项目"
+      ],
+      "uses": "用于服装和家纺安全合规检验。",
+      "confusion": "不是所有偶氮染料都禁用，被限制的是能分解出特定致癌芳香胺的种类。",
+      "exampleEn": "Azo dyes are strictly regulated.",
+      "exampleZh": "可分解致癌芳香胺染料受到严格管控。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "fiber_content",
+      "nameZh": "纤维含量",
+      "nameEn": "Fiber Content",
+      "pinyin": "xiān wéi hán liàng",
+      "category": "testing",
+      "tagline": "成分比例 · 吊牌依据",
+      "definition": "纤维含量是纺织品中各种纤维所占的比例。它是吊牌成分标注的依据，影响价格和洗护方式。检测需定性鉴别纤维种类并定量分析比例。",
+      "features": [
+        "各纤维所占比例",
+        "吊牌标注依据",
+        "需定性加定量检测"
+      ],
+      "uses": "用于服装成分标识和质量检验。",
+      "confusion": "纤维含量看比例，不只看有没有；少量氨纶也要按规定标注。",
+      "exampleEn": "Fiber content is shown on the label.",
+      "exampleZh": "纤维含量标在吊牌上。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "yarn_evenness",
+      "nameZh": "条干均匀度",
+      "nameEn": "Yarn Evenness",
+      "pinyin": "tiáo gān jūn yún dù",
+      "category": "testing",
+      "tagline": "纱线粗细均匀程度",
+      "definition": "条干均匀度表示纱线沿长度方向粗细变化的均匀程度。条干差会出现粗节、细节和布面条纹。它是纱线质量的重要指标。",
+      "features": [
+        "粗细变化程度",
+        "影响布面均匀性",
+        "纱线质量指标"
+      ],
+      "uses": "用于纱线质量评价和纺纱工艺控制。",
+      "confusion": "条干均匀不等于纱线强，均匀度和强力是两个指标。",
+      "exampleEn": "Yarn evenness affects fabric appearance.",
+      "exampleZh": "条干均匀度影响面料外观。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "twist",
+      "nameZh": "捻度",
+      "nameEn": "Twist",
+      "pinyin": "niǎn dù",
+      "category": "testing",
+      "tagline": "加捻程度 · 影响强力手感",
+      "definition": "捻度是纱线单位长度内的捻回数。它影响纱线强力、毛羽、手感和织物风格。捻度太低纱线松散，太高则手感硬、易扭结。",
+      "features": [
+        "单位长度捻回数",
+        "影响强力与手感",
+        "过高过低都不好"
+      ],
+      "uses": "用于纱线规格和织物风格设计。",
+      "confusion": "捻度与捻向不同，捻向分S捻和Z捻，捻度表示多少。",
+      "exampleEn": "Twist gives yarn its strength.",
+      "exampleZh": "捻度赋予纱线强力。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "fabric_weight",
+      "nameZh": "克重",
+      "nameEn": "Fabric Weight",
+      "pinyin": "kè zhòng",
+      "category": "testing",
+      "tagline": "单位面积重量 · 厚薄参考",
+      "definition": "克重是织物单位面积的重量，常用克每平方米表示。它能粗略反映面料厚薄和用料。相同克重下，不同结构手感差别仍很大。",
+      "features": [
+        "克每平方米表示",
+        "反映用料和厚薄",
+        "不能单独判断品质"
+      ],
+      "uses": "用于面料规格、报价和服装选材。",
+      "confusion": "克重高不一定更保暖，蓬松结构锁空气的能力也很重要。",
+      "exampleEn": "Fabric weight is measured in GSM.",
+      "exampleZh": "克重以克每平方米计量。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "thread_count",
+      "nameZh": "经纬密度",
+      "nameEn": "Thread Count",
+      "pinyin": "jīng wěi mì dù",
+      "category": "testing",
+      "tagline": "单位长度纱线根数",
+      "definition": "经纬密度是织物单位长度内经纱和纬纱的根数。它影响布面紧密度、厚度和透气性。密度常用根每10厘米或根每英寸表示。",
+      "features": [
+        "经纬纱根数",
+        "影响紧密度透气性",
+        "注意计量单位"
+      ],
+      "uses": "用于梭织面料规格和质量检验。",
+      "confusion": "经纬密度与克重相关但不同，纱线粗细也会影响克重。",
+      "exampleEn": "Thread count describes fabric density.",
+      "exampleZh": "经纬密度描述面料紧密度。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "bursting_strength",
+      "nameZh": "顶破强力",
+      "nameEn": "Bursting Strength",
+      "pinyin": "dǐng pò qiáng lì",
+      "category": "testing",
+      "tagline": "顶压破裂力 · 针织常用",
+      "definition": "顶破强力是织物在垂直顶压下破裂时承受的力。它适合评价针织物等受力方向不单一的材料。测试常用钢球或液压法。",
+      "features": [
+        "垂直顶压至破裂",
+        "适合针织物评价",
+        "模拟局部受力"
+      ],
+      "uses": "用于针织服装、袜子和非织造布检验。",
+      "confusion": "顶破强力是面受力，拉伸强力是条样拉伸，适用材料不同。",
+      "exampleEn": "Bursting strength tests knitted fabrics.",
+      "exampleZh": "顶破强力用于测试针织物。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "seam_slippage",
+      "nameZh": "接缝滑移",
+      "nameEn": "Seam Slippage",
+      "pinyin": "jiē fèng huá yí",
+      "category": "testing",
+      "tagline": "缝口纱线滑移 · 易露缝",
+      "definition": "接缝滑移是服装接缝处纱线在受力时滑移、缝口张开的现象。它与织物结构、纱线光滑度和缝制工艺有关。滑移严重会露出缝隙甚至破损。",
+      "features": [
+        "缝口纱线滑开",
+        "影响服装耐用外观",
+        "与结构缝制有关"
+      ],
+      "uses": "用于衬衫、裙装等梭织服装检验。",
+      "confusion": "接缝滑移不是线断了，而是纱线在缝口处移位张开。",
+      "exampleEn": "Seam slippage weakens garment seams.",
+      "exampleZh": "接缝滑移削弱服装接缝。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "dimensional_stability",
+      "nameZh": "尺寸稳定性",
+      "nameEn": "Dimensional Stability",
+      "pinyin": "chǐ cùn wěn dìng xìng",
+      "category": "testing",
+      "tagline": "洗后不变形 · 尺寸保持",
+      "definition": "尺寸稳定性是纺织品在洗涤、熨烫等作用后保持原尺寸的能力。它综合反映缩水、伸长等变化。稳定性好，服装更合体耐穿。",
+      "features": [
+        "保持原尺寸能力",
+        "综合缩水伸长变化",
+        "影响合体耐穿"
+      ],
+      "uses": "用于服装和家纺质量评价。",
+      "confusion": "尺寸稳定性是综合概念，缩水率是其中一个具体测量。",
+      "exampleEn": "Dimensional stability keeps clothes fitting well.",
+      "exampleZh": "尺寸稳定性让衣服保持合体。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "whiteness",
+      "nameZh": "白度",
+      "nameEn": "Whiteness",
+      "pinyin": "bái dù",
+      "category": "testing",
+      "tagline": "白色程度 · 仪器评定",
+      "definition": "白度是白色纺织品洁白程度的量化指标。它可用仪器测量并以数值表示。漂白和增白整理都会影响白度。",
+      "features": [
+        "洁白程度量化",
+        "仪器测量评定",
+        "受漂白增白影响"
+      ],
+      "uses": "用于白布、床品和医用纺织品检验。",
+      "confusion": "白度高不一定更安全，增白剂使用也要符合相关要求。",
+      "exampleEn": "Whiteness is measured by instruments.",
+      "exampleZh": "白度由仪器测量。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "drapability",
+      "nameZh": "悬垂性",
+      "nameEn": "Drapability",
+      "pinyin": "xuán chuí xìng",
+      "category": "testing",
+      "tagline": "自然下垂形态 · 柔顺程度",
+      "definition": "悬垂性是织物在自重下自然下垂形成优美褶皱的能力。它影响裙装、窗帘的造型效果。纤维、纱线、组织和整理都会改变悬垂性。",
+      "features": [
+        "自重下垂成褶",
+        "影响服装造型",
+        "受多因素影响"
+      ],
+      "uses": "用于裙装、礼服和窗帘面料评价。",
+      "confusion": "悬垂好不等于柔软无骨，适度支撑才能形成好看褶皱。",
+      "exampleEn": "Drapability makes skirts flow nicely.",
+      "exampleZh": "悬垂性让裙子飘逸好看。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "stiffness",
+      "nameZh": "硬挺度",
+      "nameEn": "Stiffness",
+      "pinyin": "yìng tǐng dù",
+      "category": "testing",
+      "tagline": "抵抗弯曲 · 挺括程度",
+      "definition": "硬挺度是织物抵抗弯曲变形的能力。它决定面料挺括还是柔软贴身。衬布、涂层和浆料整理常用来提高硬挺度。",
+      "features": [
+        "抵抗弯曲变形",
+        "决定挺括程度",
+        "可通过整理调节"
+      ],
+      "uses": "用于西装、帽子、包袋和衬布评价。",
+      "confusion": "硬挺度与厚度相关但不相同，薄面料也可经整理变挺。",
+      "exampleEn": "Stiffness helps collars stand up.",
+      "exampleZh": "硬挺度帮助领子立起来。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "elastic_recovery",
+      "nameZh": "弹性回复",
+      "nameEn": "Elastic Recovery",
+      "pinyin": "tán xìng huí fù",
+      "category": "testing",
+      "tagline": "拉伸后恢复 · 不易松垮",
+      "definition": "弹性回复是织物拉伸后恢复原尺寸的能力。它影响紧身衣、袜子等是否越穿越松。氨纶含量和织物结构是关键因素。",
+      "features": [
+        "拉伸后恢复原状",
+        "防止越穿越松",
+        "与氨纶结构有关"
+      ],
+      "uses": "用于弹力服装、袜子和运动面料评价。",
+      "confusion": "能拉长不等于回复好，弹性回复差的面料拉长后会松垮。",
+      "exampleEn": "Elastic recovery prevents sagging.",
+      "exampleZh": "弹性回复防止松垮下垂。",
+      "image": "cat_testing.webp"
+    },
+    {
+      "id": "flammability",
+      "nameZh": "阻燃性",
+      "nameEn": "Flammability",
+      "pinyin": "zǔ rán xìng",
+      "category": "testing",
+      "tagline": "燃烧难易 · 安全性能",
+      "definition": "阻燃性是纺织品抵抗燃烧、延缓火焰蔓延的能力。阻燃不等于完全不燃，而是难燃、离火自熄等表现。儿童睡衣、窗帘和防护服尤其重视。",
+      "features": [
+        "抵抗燃烧蔓延",
+        "阻燃不等于不燃",
+        "防护产品重点指标"
+      ],
+      "uses": "用于防护服、窗帘和儿童服装检验。",
+      "confusion": "阻燃性与耐热性不同，耐热材料也可能在火焰中燃烧。",
+      "exampleEn": "Flammability testing improves safety.",
+      "exampleZh": "阻燃性测试提升安全性。",
+      "image": "cat_testing.webp"
+    }
+  ]
+}

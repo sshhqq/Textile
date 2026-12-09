@@ -1,0 +1,209 @@
+package com.hengqi.textile.ui
+
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.GridView
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.hengqi.textile.data.Category
+import com.hengqi.textile.data.FavoritesStore
+import com.hengqi.textile.data.Term
+import com.hengqi.textile.data.TermRepository
+import com.hengqi.textile.data.dailyTerm
+import com.hengqi.textile.ui.theme.IosColors
+import java.time.LocalDate
+
+private sealed interface Screen {
+    data object Home : Screen
+    data object Categories : Screen
+    data object Favorites : Screen
+    data class CategoryTerms(val category: Category) : Screen
+    data class Search(val initialQuery: String) : Screen
+    data class Detail(val term: Term) : Screen
+}
+
+private enum class Tab(val label: String, val icon: ImageVector) {
+    HOME("首页", Icons.Filled.Home),
+    CATEGORIES("分类", Icons.Filled.GridView),
+    FAVORITES("收藏", Icons.Filled.Bookmark)
+}
+
+@Composable
+fun TextileApp() {
+    val context = LocalContext.current
+    val terms = remember { TermRepository.load(context) }
+    val favoritesStore = remember { FavoritesStore(context) }
+    var favoriteIds by remember { mutableStateOf(favoritesStore.load()) }
+    var screen by remember { mutableStateOf<Screen>(Screen.Home) }
+    // 记录进入详情/列表前的页面，返回时回到原处
+    var backStack by remember { mutableStateOf<List<Screen>>(emptyList()) }
+
+    fun navigate(to: Screen) {
+        backStack = backStack + screen
+        screen = to
+    }
+
+    fun goBack() {
+        val previous = backStack.lastOrNull()
+        if (previous != null) {
+            backStack = backStack.dropLast(1)
+            screen = previous
+        } else {
+            screen = Screen.Home
+        }
+    }
+
+    fun switchTab(tab: Tab) {
+        backStack = emptyList()
+        screen = when (tab) {
+            Tab.HOME -> Screen.Home
+            Tab.CATEGORIES -> Screen.Categories
+            Tab.FAVORITES -> Screen.Favorites
+        }
+    }
+
+    val currentTab = when (screen) {
+        Screen.Home -> Tab.HOME
+        Screen.Categories, is Screen.CategoryTerms -> Tab.CATEGORIES
+        Screen.Favorites -> Tab.FAVORITES
+        is Screen.Search, is Screen.Detail -> null
+    }
+
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(IosColors.Background)
+            .statusBarsPadding()
+    ) {
+        AnimatedContent(
+            targetState = screen,
+            transitionSpec = {
+                (slideInHorizontally(tween(300)) { it / 4 } + fadeIn(tween(300)))
+                    .togetherWith(slideOutHorizontally(tween(300)) { -it / 4 } + fadeOut(tween(300)))
+            },
+            label = "screenTransition"
+        ) { current ->
+            when (current) {
+                Screen.Home -> HomeScreen(
+                    daily = dailyTerm(terms, LocalDate.now().toEpochDay()),
+                    onSearch = { query -> navigate(Screen.Search(query)) },
+                    onOpenTerm = { term -> navigate(Screen.Detail(term)) },
+                    onOpenCategory = { category -> navigate(Screen.CategoryTerms(category)) }
+                )
+                Screen.Categories -> CategoryListScreen(
+                    onOpenCategory = { category -> navigate(Screen.CategoryTerms(category)) }
+                )
+                Screen.Favorites -> TermListScreen(
+                    title = "收藏",
+                    terms = terms.filter { it.id in favoriteIds },
+                    emptyText = "还没有收藏的术语\n在词条页点右上角星星收藏",
+                    onBack = null,
+                    onOpenTerm = { term -> navigate(Screen.Detail(term)) }
+                )
+                is Screen.CategoryTerms -> TermListScreen(
+                    title = current.category.nameZh,
+                    terms = terms.filter { it.category == current.category },
+                    emptyText = "这个分类暂时没有词条",
+                    onBack = { goBack() },
+                    onOpenTerm = { term -> navigate(Screen.Detail(term)) }
+                )
+                is Screen.Search -> SearchScreen(
+                    allTerms = terms,
+                    initialQuery = current.initialQuery,
+                    onBack = { goBack() },
+                    onOpenTerm = { term -> navigate(Screen.Detail(term)) }
+                )
+                is Screen.Detail -> TermDetailScreen(
+                    term = current.term,
+                    isFavorite = current.term.id in favoriteIds,
+                    onToggleFavorite = {
+                        favoriteIds = if (current.term.id in favoriteIds) {
+                            favoriteIds - current.term.id
+                        } else {
+                            favoriteIds + current.term.id
+                        }
+                        favoritesStore.save(favoriteIds)
+                    },
+                    onBack = { goBack() }
+                )
+            }
+        }
+
+        // 底部毛玻璃感标签栏
+        Box(
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .fillMaxWidth()
+                .background(IosColors.TabBar)
+                .navigationBarsPadding()
+        ) {
+            Column {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(0.5.dp)
+                        .background(IosColors.Separator)
+                )
+                Row(modifier = Modifier.padding(top = 8.dp, bottom = 6.dp)) {
+                    Tab.entries.forEach { tab ->
+                        val selected = tab == currentTab
+                        Column(
+                            modifier = Modifier
+                                .weight(1f)
+                                .clickable { switchTab(tab) }
+                                .padding(vertical = 2.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally
+                        ) {
+                            Icon(
+                                imageVector = tab.icon,
+                                contentDescription = tab.label,
+                                tint = if (selected) IosColors.Blue else IosColors.SecondaryLabel,
+                                modifier = Modifier.size(26.dp)
+                            )
+                            Spacer(Modifier.height(2.dp))
+                            Text(
+                                text = tab.label,
+                                fontSize = 11.sp,
+                                fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal,
+                                color = if (selected) IosColors.Blue else IosColors.SecondaryLabel
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
