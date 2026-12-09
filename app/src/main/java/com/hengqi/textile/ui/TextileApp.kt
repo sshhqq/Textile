@@ -1,5 +1,6 @@
 package com.hengqi.textile.ui
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -94,6 +95,9 @@ fun TextileApp() {
             Tab.FAVORITES -> Screen.Favorites
         }
     }
+
+    // 系统返回键/侧滑手势：有上一页时回到上一页，只有在标签根页面才退出 App
+    BackHandler(enabled = backStack.isNotEmpty()) { goBack() }
 
     val currentTab = when (screen) {
         Screen.Home -> Tab.HOME

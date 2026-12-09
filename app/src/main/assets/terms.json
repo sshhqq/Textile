@@ -56,7 +56,7 @@
       "confusion": "苎麻不是亚麻：苎麻纤维更长更强，亚麻则相对细柔，布面节结更常见。",
       "exampleEn": "Ramie is often blended with cotton.",
       "exampleZh": "苎麻常与棉混纺。",
-      "image": "cat_fiber.webp"
+      "image": "ramie.webp"
     },
     {
       "id": "silk",
@@ -113,7 +113,7 @@
       "confusion": "羊绒不是绵羊毛的细毛，而是山羊绒毛；吊牌中的羊毛与羊绒不能混为一谈。",
       "exampleEn": "This cashmere sweater is very soft.",
       "exampleZh": "这件羊绒毛衣非常柔软。",
-      "image": "cat_fiber.webp"
+      "image": "cashmere.webp"
     },
     {
       "id": "mohair",
@@ -132,7 +132,7 @@
       "confusion": "马海毛不是马毛，而是安哥拉山羊毛；名称来自音译，容易误解。",
       "exampleEn": "Mohair gives the sweater a fluffy look.",
       "exampleZh": "马海毛让毛衣看起来蓬松。",
-      "image": "cat_fiber.webp"
+      "image": "mohair.webp"
     },
     {
       "id": "polyester",
@@ -189,7 +189,7 @@
       "confusion": "腈纶常被称作人造羊毛，但成分是合成聚合物，不含羊毛蛋白。",
       "exampleEn": "Acrylic yarn is used for sweaters.",
       "exampleZh": "腈纶纱用于织毛衣。",
-      "image": "cat_fiber.webp"
+      "image": "acrylic.webp"
     },
     {
       "id": "spandex",
@@ -227,7 +227,7 @@
       "confusion": "粘胶与棉同属纤维素类，但粘胶是再生纤维，湿强和耐洗性通常不如棉。",
       "exampleEn": "Viscose fabric drapes beautifully.",
       "exampleZh": "粘胶面料悬垂感很好。",
-      "image": "cat_fiber.webp"
+      "image": "viscose.webp"
     },
     {
       "id": "lyocell",
@@ -246,7 +246,7 @@
       "confusion": "莱赛尔与粘胶同为再生纤维素纤维，但莱赛尔湿强更高、工艺路线不同。",
       "exampleEn": "Lyocell feels smooth against the skin.",
       "exampleZh": "莱赛尔贴身感觉光滑。",
-      "image": "cat_fiber.webp"
+      "image": "lyocell.webp"
     },
     {
       "id": "modal",
@@ -265,7 +265,7 @@
       "confusion": "莫代尔不是棉的别名，而是再生纤维素纤维；它更滑软，棉更天然蓬松。",
       "exampleEn": "Modal underwear is soft and breathable.",
       "exampleZh": "莫代尔内衣柔软透气。",
-      "image": "cat_fiber.webp"
+      "image": "modal.webp"
     },
     {
       "id": "acetate",
@@ -284,7 +284,7 @@
       "confusion": "醋酯纤维常作仿真丝里料，但成分不同于蚕丝，耐热和洗护要求也不同。",
       "exampleEn": "Acetate lining feels like silk.",
       "exampleZh": "醋酯里料摸起来像真丝。",
-      "image": "cat_fiber.webp"
+      "image": "acetate.webp"
     },
     {
       "id": "polypropylene",
@@ -303,7 +303,7 @@
       "confusion": "丙纶与涤纶都快干，但丙纶更轻、更疏水，染色和耐热性更弱。",
       "exampleEn": "Polypropylene fabric is light and dry.",
       "exampleZh": "丙纶面料轻便干爽。",
-      "image": "cat_fiber.webp"
+      "image": "polypropylene.webp"
     },
     {
       "id": "aramid",
@@ -322,7 +322,7 @@
       "confusion": "芳纶与锦纶同属聚酰胺家族，但芳纶分子结构更刚性，耐热和强度高得多。",
       "exampleEn": "Aramid fibers protect firefighters.",
       "exampleZh": "芳纶纤维保护消防员。",
-      "image": "cat_fiber.webp"
+      "image": "aramid.webp"
     },
     {
       "id": "carbon_fiber",
@@ -341,7 +341,7 @@
       "confusion": "碳纤维织物常指碳纤维布或复合材料，不是可直接穿着的纺织面料。",
       "exampleEn": "Carbon fiber makes bikes lighter.",
       "exampleZh": "碳纤维让自行车更轻。",
-      "image": "cat_fiber.webp"
+      "image": "carbon_fiber.webp"
     },
     {
       "id": "glass_fiber",
@@ -360,7 +360,7 @@
       "confusion": "玻璃纤维与碳纤维都用于复合材料，前者成本较低，后者更轻、刚度更高。",
       "exampleEn": "Glass fiber reinforces plastic parts.",
       "exampleZh": "玻璃纤维增强塑料部件。",
-      "image": "cat_fiber.webp"
+      "image": "glass_fiber.webp"
     },
     {
       "id": "bamboo_fiber",
@@ -379,7 +379,7 @@
       "confusion": "竹浆粘胶与天然竹原纤维不同，前者本质是再生纤维素纤维。",
       "exampleEn": "Bamboo fiber towels absorb water well.",
       "exampleZh": "竹纤维毛巾吸水性好。",
-      "image": "cat_fiber.webp"
+      "image": "bamboo_fiber.webp"
     },
     {
       "id": "hemp",
@@ -398,7 +398,7 @@
       "confusion": "纺织用大麻纤维来自工业大麻的茎部，与毒品概念不同，合规产品有明确标准。",
       "exampleEn": "Hemp fabric is strong and breathable.",
       "exampleZh": "大麻纤维面料强韧透气。",
-      "image": "cat_fiber.webp"
+      "image": "hemp.webp"
     },
     {
       "id": "alpaca",
@@ -417,7 +417,7 @@
       "confusion": "羊驼毛不是羊毛加驼毛，而是羊驼自身的毛发纤维。",
       "exampleEn": "Alpaca wool is warm and light.",
       "exampleZh": "羊驼毛保暖又轻盈。",
-      "image": "cat_fiber.webp"
+      "image": "alpaca.webp"
     },
     {
       "id": "down",
@@ -436,7 +436,7 @@
       "confusion": "羽绒含量看绒子含量等指标，羽毛多不等于更保暖，蓬松度也很重要。",
       "exampleEn": "Down jackets are warm in cold weather.",
       "exampleZh": "羽绒服在寒冷天气很保暖。",
-      "image": "cat_fiber.webp"
+      "image": "down.webp"
     },
     {
       "id": "staple_fiber",
@@ -455,7 +455,7 @@
       "confusion": "短纤维与长丝相对：前者靠加捻抱合，后者本身连续不断。",
       "exampleEn": "Cotton is a staple fiber.",
       "exampleZh": "棉是一种短纤维。",
-      "image": "cat_fiber.webp"
+      "image": "staple_fiber.webp"
     },
     {
       "id": "filament",
@@ -474,7 +474,7 @@
       "confusion": "长丝不是一根很长的短纤维，而是连续成形的丝条；复丝由多根单丝组成。",
       "exampleEn": "Silk filament is long and smooth.",
       "exampleZh": "蚕丝长丝又长又光滑。",
-      "image": "cat_fiber.webp"
+      "image": "filament.webp"
     },
     {
       "id": "woven",
@@ -531,7 +531,7 @@
       "confusion": "平纹、斜纹、缎纹是三原组织；平纹交织最频繁，缎纹浮长最长。",
       "exampleEn": "Plain weave is the simplest weave.",
       "exampleZh": "平纹是最简单的织物组织。",
-      "image": "cat_fabric.webp"
+      "image": "plain_weave.webp"
     },
     {
       "id": "twill",
@@ -550,7 +550,7 @@
       "confusion": "斜纹指织物组织，条纹指颜色或图案；斜纹布不一定有彩色条纹。",
       "exampleEn": "Twill fabric shows diagonal lines.",
       "exampleZh": "斜纹面料有斜向纹路。",
-      "image": "cat_fabric.webp"
+      "image": "twill.webp"
     },
     {
       "id": "satin",
@@ -569,7 +569,7 @@
       "confusion": "缎纹是组织名称，不等于真丝；涤纶也能织成缎纹面料。",
       "exampleEn": "Satin shines under the light.",
       "exampleZh": "缎纹面料在灯光下发亮。",
-      "image": "cat_fabric.webp"
+      "image": "satin.webp"
     },
     {
       "id": "denim",
@@ -607,7 +607,7 @@
       "confusion": "雪纺不指定成分，真丝、涤纶等都可做雪纺；看成分不能只看名称。",
       "exampleEn": "Chiffon dresses flow in the wind.",
       "exampleZh": "雪纺裙在风中飘动。",
-      "image": "cat_fabric.webp"
+      "image": "chiffon.webp"
     },
     {
       "id": "organza",
@@ -626,7 +626,7 @@
       "confusion": "欧根纱比雪纺更挺更透，雪纺更柔软垂顺。",
       "exampleEn": "Organza makes the skirt puffy.",
       "exampleZh": "欧根纱让裙摆蓬起来。",
-      "image": "cat_fabric.webp"
+      "image": "organza.webp"
     },
     {
       "id": "lace",
@@ -645,7 +645,7 @@
       "confusion": "蕾丝与网眼布都有孔洞，但蕾丝重在花纹图案，网眼布重在网状结构。",
       "exampleEn": "Lace adds elegance to the dress.",
       "exampleZh": "蕾丝让裙子更优雅。",
-      "image": "cat_fabric.webp"
+      "image": "lace.webp"
     },
     {
       "id": "velvet",
@@ -664,7 +664,7 @@
       "confusion": "天鹅绒与灯芯绒都有绒面，前者平整细腻，后者有纵向绒条。",
       "exampleEn": "Velvet feels soft and luxurious.",
       "exampleZh": "天鹅绒摸起来柔软华丽。",
-      "image": "cat_fabric.webp"
+      "image": "velvet.webp"
     },
     {
       "id": "corduroy",
@@ -683,7 +683,7 @@
       "confusion": "灯芯绒的条纹是绒条结构，不是印花条纹。",
       "exampleEn": "Corduroy pants are warm for autumn.",
       "exampleZh": "灯芯绒裤子适合秋天穿。",
-      "image": "cat_fabric.webp"
+      "image": "corduroy.webp"
     },
     {
       "id": "tweed",
@@ -702,7 +702,7 @@
       "confusion": "粗花呢重在粗纺毛感与杂色外观，不等同于所有格纹毛呢。",
       "exampleEn": "Tweed jackets look classic.",
       "exampleZh": "粗花呢夹克看起来很经典。",
-      "image": "cat_fabric.webp"
+      "image": "tweed.webp"
     },
     {
       "id": "jersey",
@@ -721,7 +721,7 @@
       "confusion": "汗布是针织结构名称，不专指某种纤维；棉汗布和涤纶汗布性能差别大。",
       "exampleEn": "Jersey is perfect for T-shirts.",
       "exampleZh": "汗布非常适合做T恤。",
-      "image": "cat_fabric.webp"
+      "image": "jersey.webp"
     },
     {
       "id": "rib",
@@ -740,7 +740,7 @@
       "confusion": "罗纹布的凸条来自线圈结构，灯芯绒的绒条来自割绒，两者不同。",
       "exampleEn": "Rib fabric is used for cuffs.",
       "exampleZh": "罗纹布用于做袖口。",
-      "image": "cat_fabric.webp"
+      "image": "rib.webp"
     },
     {
       "id": "fleece",
@@ -759,7 +759,7 @@
       "confusion": "摇粒绒不是羊毛绒，而是化纤抓绒面料；保暖靠绒层锁住空气。",
       "exampleEn": "Fleece jackets are light and warm.",
       "exampleZh": "摇粒绒外套轻便保暖。",
-      "image": "cat_fabric.webp"
+      "image": "fleece.webp"
     },
     {
       "id": "nonwoven",
@@ -778,7 +778,7 @@
       "confusion": "非织造布也叫无纺布，但它不是没有纤维，而是没有传统织造过程。",
       "exampleEn": "Nonwoven fabric is used in masks.",
       "exampleZh": "非织造布用于口罩。",
-      "image": "cat_fabric.webp"
+      "image": "nonwoven.webp"
     },
     {
       "id": "mesh",
@@ -797,7 +797,7 @@
       "confusion": "网眼布重在功能孔眼，蕾丝重在花纹装饰，两者结构和用途不同。",
       "exampleEn": "Mesh panels improve ventilation.",
       "exampleZh": "网眼拼接能改善透气。",
-      "image": "cat_fabric.webp"
+      "image": "mesh.webp"
     },
     {
       "id": "canvas",
@@ -816,7 +816,7 @@
       "confusion": "帆布是面料类型，不专指棉；成分不同，重量和耐水性差别很大。",
       "exampleEn": "Canvas bags are sturdy and practical.",
       "exampleZh": "帆布包结实又实用。",
-      "image": "cat_fabric.webp"
+      "image": "canvas.webp"
     },
     {
       "id": "poplin",
@@ -835,7 +835,7 @@
       "confusion": "府绸不是丝绸，名称虽带绸，常见成分是棉。",
       "exampleEn": "Poplin shirts look neat and crisp.",
       "exampleZh": "府绸衬衫看起来整洁挺括。",
-      "image": "cat_fabric.webp"
+      "image": "poplin.webp"
     },
     {
       "id": "flannel",
@@ -854,7 +854,7 @@
       "confusion": "法兰绒指绒面风格，不保证含羊毛；购买时要看纤维成分。",
       "exampleEn": "Flannel pajamas feel cozy.",
       "exampleZh": "法兰绒睡衣穿着很舒适。",
-      "image": "cat_fabric.webp"
+      "image": "flannel.webp"
     },
     {
       "id": "seersucker",
@@ -873,7 +873,7 @@
       "confusion": "泡泡纱的皱是织造或整理形成的结构，不是洗坏了的褶皱。",
       "exampleEn": "Seersucker suits are great for summer.",
       "exampleZh": "泡泡纱套装很适合夏天。",
-      "image": "cat_fabric.webp"
+      "image": "seersucker.webp"
     },
     {
       "id": "jacquard",
@@ -892,7 +892,7 @@
       "confusion": "提花是织出图案，印花是把图案印到布面；翻看背面常能分辨。",
       "exampleEn": "Jacquard patterns are woven into fabric.",
       "exampleZh": "提花图案是织进面料里的。",
-      "image": "cat_fabric.webp"
+      "image": "jacquard.webp"
     },
     {
       "id": "terry",
@@ -911,7 +911,7 @@
       "confusion": "毛巾布靠毛圈吸水，普通棉布靠纤维吸湿；毛圈结构是关键。",
       "exampleEn": "Terry cloth absorbs water quickly.",
       "exampleZh": "毛巾布吸水很快。",
-      "image": "cat_fabric.webp"
+      "image": "terry.webp"
     },
     {
       "id": "interlining",
@@ -930,7 +930,7 @@
       "confusion": "衬布藏在面料与里料之间，里料是贴身可见的内层，两者作用不同。",
       "exampleEn": "Interlining helps collars keep shape.",
       "exampleZh": "衬布帮助领子保持形状。",
-      "image": "cat_fabric.webp"
+      "image": "interlining.webp"
     },
     {
       "id": "lining",
@@ -949,7 +949,7 @@
       "confusion": "里料不是衬布：里料可见且贴身，衬布主要负责支撑塑形。",
       "exampleEn": "The lining makes the coat easy to wear.",
       "exampleZh": "里料让外套更容易穿脱。",
-      "image": "cat_fabric.webp"
+      "image": "lining.webp"
     },
     {
       "id": "yarn",
@@ -987,7 +987,7 @@
       "confusion": "纺纱针对短纤维，长丝生产叫纺丝，两者原料形态不同。",
       "exampleEn": "Spinning turns fibers into yarn.",
       "exampleZh": "纺纱把纤维变成纱线。",
-      "image": "cat_craft.webp"
+      "image": "spinning.webp"
     },
     {
       "id": "carding",
@@ -1006,7 +1006,7 @@
       "confusion": "梳棉是纺纱前道工序，不是把成品棉布梳一遍。",
       "exampleEn": "Carding cleans and aligns cotton fibers.",
       "exampleZh": "梳棉清洁并理顺棉纤维。",
-      "image": "cat_craft.webp"
+      "image": "carding.webp"
     },
     {
       "id": "weaving",
@@ -1025,7 +1025,7 @@
       "confusion": "织造多指梭织，针织是线圈成圈，两者成布原理不同。",
       "exampleEn": "Weaving interlaces warp and weft yarns.",
       "exampleZh": "织造使经纱和纬纱交织。",
-      "image": "cat_craft.webp"
+      "image": "weaving.webp"
     },
     {
       "id": "warping",
@@ -1044,7 +1044,7 @@
       "confusion": "整经处理经纱，纬纱一般不经整经；经纬方向不能混淆。",
       "exampleEn": "Warping prepares yarns for weaving.",
       "exampleZh": "整经为织造准备经纱。",
-      "image": "cat_craft.webp"
+      "image": "warping.webp"
     },
     {
       "id": "sizing",
@@ -1063,7 +1063,7 @@
       "confusion": "上浆是织前保护，涂层是布面功能整理，目的和阶段不同。",
       "exampleEn": "Sizing protects warp yarns during weaving.",
       "exampleZh": "上浆在织造时保护经纱。",
-      "image": "cat_craft.webp"
+      "image": "sizing.webp"
     },
     {
       "id": "dyeing",
@@ -1120,7 +1120,7 @@
       "confusion": "后整理是总称，丝光、预缩、起绒等都是具体整理方法。",
       "exampleEn": "Finishing improves fabric performance.",
       "exampleZh": "后整理提升面料性能。",
-      "image": "cat_craft.webp"
+      "image": "finishing.webp"
     },
     {
       "id": "bleaching",
@@ -1139,7 +1139,7 @@
       "confusion": "漂白是去色素变白，增白是靠荧光增白剂增亮，两者原理不同。",
       "exampleEn": "Bleaching makes cotton whiter.",
       "exampleZh": "漂白使棉布更白。",
-      "image": "cat_craft.webp"
+      "image": "bleaching.webp"
     },
     {
       "id": "scouring",
@@ -1158,7 +1158,7 @@
       "confusion": "精练重在去杂，漂白重在去色素；两者常连在一起但目的不同。",
       "exampleEn": "Scouring removes impurities from cotton.",
       "exampleZh": "精练去除棉中的杂质。",
-      "image": "cat_craft.webp"
+      "image": "scouring.webp"
     },
     {
       "id": "mercerizing",
@@ -1177,7 +1177,7 @@
       "confusion": "丝光不是涂上丝，而是碱处理改变棉纤维结构。",
       "exampleEn": "Mercerizing makes cotton shiny and strong.",
       "exampleZh": "丝光使棉更亮更强。",
-      "image": "cat_craft.webp"
+      "image": "mercerizing.webp"
     },
     {
       "id": "sanforizing",
@@ -1196,7 +1196,7 @@
       "confusion": "预缩是工厂预先处理，缩水率是检测结果；处理好不等于完全不缩。",
       "exampleEn": "Sanforizing reduces fabric shrinkage.",
       "exampleZh": "预缩整理减少面料缩水。",
-      "image": "cat_craft.webp"
+      "image": "sanforizing.webp"
     },
     {
       "id": "singeing",
@@ -1215,7 +1215,7 @@
       "confusion": "烧毛处理表面茸毛，起绒则故意拉出绒毛，目的正好相反。",
       "exampleEn": "Singeing removes surface fuzz.",
       "exampleZh": "烧毛去除表面绒毛。",
-      "image": "cat_craft.webp"
+      "image": "singeing.webp"
     },
     {
       "id": "raising",
@@ -1234,7 +1234,7 @@
       "confusion": "起绒是拉出纤维成绒，植绒是把短绒粘到基布上，方法不同。",
       "exampleEn": "Raising creates a soft fuzzy surface.",
       "exampleZh": "起绒形成柔软的绒面。",
-      "image": "cat_craft.webp"
+      "image": "raising.webp"
     },
     {
       "id": "embroidery",
@@ -1253,7 +1253,7 @@
       "confusion": "刺绣是线迹构成图案，印花是颜料或染料构成图案。",
       "exampleEn": "Embroidery decorates clothes with thread.",
       "exampleZh": "刺绣用线装饰服装。",
-      "image": "cat_craft.webp"
+      "image": "embroidery.webp"
     },
     {
       "id": "quilting",
@@ -1272,7 +1272,7 @@
       "confusion": "绗缝是多层缝合，普通缝纫多是拼接裁片；前者重在固定填充。",
       "exampleEn": "Quilting keeps the filling in place.",
       "exampleZh": "绗缝使填充物保持原位。",
-      "image": "cat_craft.webp"
+      "image": "quilting.webp"
     },
     {
       "id": "laminating",
@@ -1291,7 +1291,7 @@
       "confusion": "复合是层与层贴合，涂层是表面涂覆一层材料，结构不同。",
       "exampleEn": "Laminating bonds layers together.",
       "exampleZh": "复合将多层材料粘合在一起。",
-      "image": "cat_craft.webp"
+      "image": "laminating.webp"
     },
     {
       "id": "coating",
@@ -1310,7 +1310,7 @@
       "confusion": "涂层在表面成膜，复合是多层贴合；防水透湿效果需看具体结构。",
       "exampleEn": "Coating makes fabric waterproof.",
       "exampleZh": "涂层使面料防水。",
-      "image": "cat_craft.webp"
+      "image": "coating.webp"
     },
     {
       "id": "heat_setting",
@@ -1329,7 +1329,7 @@
       "confusion": "热定形靠热量稳定结构，预缩靠机械压缩，两者对象和原理不同。",
       "exampleEn": "Heat setting stabilizes synthetic fabrics.",
       "exampleZh": "热定形稳定合成纤维面料。",
-      "image": "cat_craft.webp"
+      "image": "heat_setting.webp"
     },
     {
       "id": "stone_wash",
@@ -1348,7 +1348,7 @@
       "confusion": "石磨水洗是成衣后处理，不是织布前的染色；效果每件略有差异。",
       "exampleEn": "Stone wash gives jeans a faded look.",
       "exampleZh": "石磨水洗让牛仔裤有褪色感。",
-      "image": "cat_craft.webp"
+      "image": "stone_wash.webp"
     },
     {
       "id": "garment_dye",
@@ -1367,7 +1367,7 @@
       "confusion": "成衣染色与面料染色顺序相反，前者更灵活但尺寸控制更难。",
       "exampleEn": "Garment dyeing colors finished clothes.",
       "exampleZh": "成衣染色给做好的衣服上色。",
-      "image": "cat_craft.webp"
+      "image": "garment_dye.webp"
     },
     {
       "id": "digital_print",
@@ -1386,7 +1386,7 @@
       "confusion": "数码印花像打印机喷墨，传统印花靠版网转移染料。",
       "exampleEn": "Digital printing suits small orders.",
       "exampleZh": "数码印花适合小批量订单。",
-      "image": "cat_craft.webp"
+      "image": "digital_print.webp"
     },
     {
       "id": "flocking",
@@ -1405,7 +1405,7 @@
       "confusion": "植绒是外加短绒粘贴，起绒是拉出织物自身纤维。",
       "exampleEn": "Flocking creates a velvet-like surface.",
       "exampleZh": "植绒形成类似天鹅绒的表面。",
-      "image": "cat_craft.webp"
+      "image": "flocking.webp"
     },
     {
       "id": "bonding",
@@ -1424,7 +1424,7 @@
       "confusion": "粘合靠胶连接，缝合靠线连接；两者强力和耐久评价方法不同。",
       "exampleEn": "Bonding joins fabric without stitches.",
       "exampleZh": "粘合不用针脚连接面料。",
-      "image": "cat_craft.webp"
+      "image": "bonding.webp"
     },
     {
       "id": "moisture_regain",
@@ -1462,7 +1462,7 @@
       "confusion": "拉伸强力是力值，拉伸强度常与截面积相关；报告时要看清单位。",
       "exampleEn": "Tensile strength shows how strong fabric is.",
       "exampleZh": "拉伸强力显示面料有多结实。",
-      "image": "cat_testing.webp"
+      "image": "tensile_strength.webp"
     },
     {
       "id": "tear_strength",
@@ -1481,7 +1481,7 @@
       "confusion": "拉伸强力是整体拉断，撕破强力是缺口继续撕开，两者不能互相替代。",
       "exampleEn": "Tear strength matters for outdoor gear.",
       "exampleZh": "撕破强力对户外装备很重要。",
-      "image": "cat_testing.webp"
+      "image": "tear_strength.webp"
     },
     {
       "id": "color_fastness",
@@ -1519,7 +1519,7 @@
       "confusion": "起毛是纤维露出表面，起球是纤维纠缠成球；起球通常经历起毛阶段。",
       "exampleEn": "Pilling makes sweaters look old.",
       "exampleZh": "起毛起球让毛衣显得旧。",
-      "image": "cat_testing.webp"
+      "image": "pilling.webp"
     },
     {
       "id": "shrinkage",
@@ -1538,7 +1538,7 @@
       "confusion": "缩水率负值常表示收缩，正值可能表示伸长，要看标准定义。",
       "exampleEn": "Shrinkage can make clothes smaller.",
       "exampleZh": "缩水会让衣服变小。",
-      "image": "cat_testing.webp"
+      "image": "shrinkage.webp"
     },
     {
       "id": "abrasion_resistance",
@@ -1557,7 +1557,7 @@
       "confusion": "耐磨不等于强力高，表面耐磨和整体拉断是不同性能。",
       "exampleEn": "Abrasion resistance extends fabric life.",
       "exampleZh": "耐磨性延长面料寿命。",
-      "image": "cat_testing.webp"
+      "image": "abrasion_resistance.webp"
     },
     {
       "id": "air_permeability",
@@ -1576,7 +1576,7 @@
       "confusion": "透气性是空气通过，透湿性是水蒸气通过；防水面料两者要分开看。",
       "exampleEn": "Air permeability keeps clothes comfortable.",
       "exampleZh": "透气性让衣服穿着舒适。",
-      "image": "cat_testing.webp"
+      "image": "air_permeability.webp"
     },
     {
       "id": "water_vapor_permeability",
@@ -1595,7 +1595,7 @@
       "confusion": "透湿不是透水，好的防水透湿面料应透气态水而不透液态水。",
       "exampleEn": "Water vapor permeability helps sweat escape.",
       "exampleZh": "透湿性帮助汗气排出。",
-      "image": "cat_testing.webp"
+      "image": "water_vapor_permeability.webp"
     },
     {
       "id": "formaldehyde",
@@ -1614,7 +1614,7 @@
       "confusion": "甲醛含量测的是可释放量，不能仅凭气味判断是否超标。",
       "exampleEn": "Formaldehyde content must meet safety limits.",
       "exampleZh": "甲醛含量必须符合安全限量。",
-      "image": "cat_testing.webp"
+      "image": "formaldehyde.webp"
     },
     {
       "id": "ph_value",
@@ -1633,7 +1633,7 @@
       "confusion": "pH值测的是萃取液酸碱性，不是面料本身像液体一样有pH。",
       "exampleEn": "The pH value should be skin-friendly.",
       "exampleZh": "pH值应亲肤友好。",
-      "image": "cat_testing.webp"
+      "image": "ph_value.webp"
     },
     {
       "id": "azo_dyes",
@@ -1652,7 +1652,7 @@
       "confusion": "不是所有偶氮染料都禁用，被限制的是能分解出特定致癌芳香胺的种类。",
       "exampleEn": "Azo dyes are strictly regulated.",
       "exampleZh": "可分解致癌芳香胺染料受到严格管控。",
-      "image": "cat_testing.webp"
+      "image": "azo_dyes.webp"
     },
     {
       "id": "fiber_content",
@@ -1671,7 +1671,7 @@
       "confusion": "纤维含量看比例，不只看有没有；少量氨纶也要按规定标注。",
       "exampleEn": "Fiber content is shown on the label.",
       "exampleZh": "纤维含量标在吊牌上。",
-      "image": "cat_testing.webp"
+      "image": "fiber_content.webp"
     },
     {
       "id": "yarn_evenness",
@@ -1690,7 +1690,7 @@
       "confusion": "条干均匀不等于纱线强，均匀度和强力是两个指标。",
       "exampleEn": "Yarn evenness affects fabric appearance.",
       "exampleZh": "条干均匀度影响面料外观。",
-      "image": "cat_testing.webp"
+      "image": "yarn_evenness.webp"
     },
     {
       "id": "twist",
@@ -1709,7 +1709,7 @@
       "confusion": "捻度与捻向不同，捻向分S捻和Z捻，捻度表示多少。",
       "exampleEn": "Twist gives yarn its strength.",
       "exampleZh": "捻度赋予纱线强力。",
-      "image": "cat_testing.webp"
+      "image": "twist.webp"
     },
     {
       "id": "fabric_weight",
@@ -1728,7 +1728,7 @@
       "confusion": "克重高不一定更保暖，蓬松结构锁空气的能力也很重要。",
       "exampleEn": "Fabric weight is measured in GSM.",
       "exampleZh": "克重以克每平方米计量。",
-      "image": "cat_testing.webp"
+      "image": "fabric_weight.webp"
     },
     {
       "id": "thread_count",
@@ -1747,7 +1747,7 @@
       "confusion": "经纬密度与克重相关但不同，纱线粗细也会影响克重。",
       "exampleEn": "Thread count describes fabric density.",
       "exampleZh": "经纬密度描述面料紧密度。",
-      "image": "cat_testing.webp"
+      "image": "thread_count.webp"
     },
     {
       "id": "bursting_strength",
@@ -1766,7 +1766,7 @@
       "confusion": "顶破强力是面受力，拉伸强力是条样拉伸，适用材料不同。",
       "exampleEn": "Bursting strength tests knitted fabrics.",
       "exampleZh": "顶破强力用于测试针织物。",
-      "image": "cat_testing.webp"
+      "image": "bursting_strength.webp"
     },
     {
       "id": "seam_slippage",
@@ -1785,7 +1785,7 @@
       "confusion": "接缝滑移不是线断了，而是纱线在缝口处移位张开。",
       "exampleEn": "Seam slippage weakens garment seams.",
       "exampleZh": "接缝滑移削弱服装接缝。",
-      "image": "cat_testing.webp"
+      "image": "seam_slippage.webp"
     },
     {
       "id": "dimensional_stability",
@@ -1804,7 +1804,7 @@
       "confusion": "尺寸稳定性是综合概念，缩水率是其中一个具体测量。",
       "exampleEn": "Dimensional stability keeps clothes fitting well.",
       "exampleZh": "尺寸稳定性让衣服保持合体。",
-      "image": "cat_testing.webp"
+      "image": "dimensional_stability.webp"
     },
     {
       "id": "whiteness",
@@ -1823,7 +1823,7 @@
       "confusion": "白度高不一定更安全，增白剂使用也要符合相关要求。",
       "exampleEn": "Whiteness is measured by instruments.",
       "exampleZh": "白度由仪器测量。",
-      "image": "cat_testing.webp"
+      "image": "whiteness.webp"
     },
     {
       "id": "drapability",
@@ -1842,7 +1842,7 @@
       "confusion": "悬垂好不等于柔软无骨，适度支撑才能形成好看褶皱。",
       "exampleEn": "Drapability makes skirts flow nicely.",
       "exampleZh": "悬垂性让裙子飘逸好看。",
-      "image": "cat_testing.webp"
+      "image": "drapability.webp"
     },
     {
       "id": "stiffness",
@@ -1861,7 +1861,7 @@
       "confusion": "硬挺度与厚度相关但不相同，薄面料也可经整理变挺。",
       "exampleEn": "Stiffness helps collars stand up.",
       "exampleZh": "硬挺度帮助领子立起来。",
-      "image": "cat_testing.webp"
+      "image": "stiffness.webp"
     },
     {
       "id": "elastic_recovery",
@@ -1880,7 +1880,7 @@
       "confusion": "能拉长不等于回复好，弹性回复差的面料拉长后会松垮。",
       "exampleEn": "Elastic recovery prevents sagging.",
       "exampleZh": "弹性回复防止松垮下垂。",
-      "image": "cat_testing.webp"
+      "image": "elastic_recovery.webp"
     },
     {
       "id": "flammability",
@@ -1899,7 +1899,7 @@
       "confusion": "阻燃性与耐热性不同，耐热材料也可能在火焰中燃烧。",
       "exampleEn": "Flammability testing improves safety.",
       "exampleZh": "阻燃性测试提升安全性。",
-      "image": "cat_testing.webp"
+      "image": "flammability.webp"
     }
   ]
 }

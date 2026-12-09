@@ -63,7 +63,7 @@ def main() -> int:
                 errors.append(f"{tid}: {field} must be a non-empty string")
         if t.get("category") not in CATEGORIES:
             errors.append(f"{tid}: invalid category {t.get('category')!r}")
-        expected_image = f"{tid}.webp" if tid in SPECIAL else f"cat_{t.get('category')}.webp"
+        expected_image = f"{tid}.webp"  # 每个词条有自己的真实照片配图
         if t.get("image") != expected_image:
             errors.append(f"{tid}: image must be {expected_image}, got {t.get('image')!r}")
     if errors:
