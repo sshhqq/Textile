@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
@@ -102,12 +103,14 @@ fun SearchField(
 @Composable
 fun HomeScreen(
     daily: Term,
+    listState: LazyListState,
     onSearch: (String) -> Unit,
     onOpenTerm: (Term) -> Unit,
     onOpenCategory: (Category) -> Unit
 ) {
     var query by remember { mutableStateOf("") }
     LazyColumn(
+        state = listState,
         modifier = Modifier.fillMaxSize(),
         contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 110.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp)
@@ -237,9 +240,11 @@ private fun CategoryCard(category: Category, modifier: Modifier = Modifier, onCl
 
 @Composable
 fun CategoryListScreen(
+    listState: LazyListState,
     onOpenCategory: (Category) -> Unit
 ) {
     LazyColumn(
+        state = listState,
         modifier = Modifier.fillMaxSize(),
         contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 110.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp)
@@ -270,12 +275,14 @@ fun CategoryListScreen(
 @Composable
 fun TermListScreen(
     title: String,
+    listState: LazyListState,
     terms: List<Term>,
     emptyText: String,
     onBack: (() -> Unit)?,
     onOpenTerm: (Term) -> Unit
 ) {
     LazyColumn(
+        state = listState,
         modifier = Modifier.fillMaxSize(),
         contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 110.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
@@ -324,11 +331,12 @@ fun TermListScreen(
 @Composable
 fun SearchScreen(
     allTerms: List<Term>,
-    initialQuery: String,
+    query: String,
+    onQueryChange: (String) -> Unit,
+    listState: LazyListState,
     onBack: () -> Unit,
     onOpenTerm: (Term) -> Unit
 ) {
-    var query by remember { mutableStateOf(initialQuery) }
     val results = remember(query, allTerms) { searchTerms(allTerms, query) }
     Column(
         modifier = Modifier
@@ -353,7 +361,7 @@ fun SearchScreen(
             )
         }
         Spacer(Modifier.height(16.dp))
-        SearchField(value = query, onValueChange = { query = it })
+        SearchField(value = query, onValueChange = onQueryChange)
         Spacer(Modifier.height(16.dp))
         if (results.isEmpty()) {
             Text(
@@ -367,6 +375,7 @@ fun SearchScreen(
             )
         } else {
             LazyColumn(
+                state = listState,
                 contentPadding = PaddingValues(bottom = 110.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {

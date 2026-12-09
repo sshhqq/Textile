@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.GridView
@@ -71,6 +72,12 @@ fun TextileApp() {
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
     // 记录进入详情/列表前的页面，返回时回到原处
     var backStack by remember { mutableStateOf<List<Screen>>(emptyList()) }
+    // 各列表的滚动状态提升到这里按 key 保存：页面切换时屏幕会重建，
+    // 传回同一个 LazyListState 才能恢复滚动位置（分类按类别分别保存，不串位）
+    val listStates = remember { mutableMapOf<String, LazyListState>() }
+    fun listState(key: String): LazyListState = listStates.getOrPut(key) { LazyListState() }
+    // 搜索词同样提升保存，从详情返回搜索页时结果和滚动位置才对得上
+    var searchQuery by remember { mutableStateOf("") }
 
     fun navigate(to: Screen) {
         backStack = backStack + screen
@@ -123,15 +130,21 @@ fun TextileApp() {
             when (current) {
                 Screen.Home -> HomeScreen(
                     daily = dailyTerm(terms, LocalDate.now().toEpochDay()),
-                    onSearch = { query -> navigate(Screen.Search(query)) },
+                    listState = listState("home"),
+                    onSearch = { query ->
+                        searchQuery = query
+                        navigate(Screen.Search(query))
+                    },
                     onOpenTerm = { term -> navigate(Screen.Detail(term)) },
                     onOpenCategory = { category -> navigate(Screen.CategoryTerms(category)) }
                 )
                 Screen.Categories -> CategoryListScreen(
+                    listState = listState("categories"),
                     onOpenCategory = { category -> navigate(Screen.CategoryTerms(category)) }
                 )
                 Screen.Favorites -> TermListScreen(
                     title = "收藏",
+                    listState = listState("favorites"),
                     terms = terms.filter { it.id in favoriteIds },
                     emptyText = "还没有收藏的术语\n在词条页点右上角星星收藏",
                     onBack = null,
@@ -139,6 +152,7 @@ fun TextileApp() {
                 )
                 is Screen.CategoryTerms -> TermListScreen(
                     title = current.category.nameZh,
+                    listState = listState("category:${current.category.name}"),
                     terms = terms.filter { it.category == current.category },
                     emptyText = "这个分类暂时没有词条",
                     onBack = { goBack() },
@@ -146,7 +160,9 @@ fun TextileApp() {
                 )
                 is Screen.Search -> SearchScreen(
                     allTerms = terms,
-                    initialQuery = current.initialQuery,
+                    query = searchQuery,
+                    onQueryChange = { searchQuery = it },
+                    listState = listState("search"),
                     onBack = { goBack() },
                     onOpenTerm = { term -> navigate(Screen.Detail(term)) }
                 )
