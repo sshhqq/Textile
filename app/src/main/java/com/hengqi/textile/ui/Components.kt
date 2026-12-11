@@ -138,6 +138,7 @@ fun CategoryIcon(category: Category, modifier: Modifier = Modifier) {
         Category.FABRIC -> Color(0xFFF5EEDD)
         Category.CRAFT -> Color(0xFFE4F0E2)
         Category.TESTING -> Color(0xFFECE7F7)
+        Category.OTHER -> Color(0xFFE9EDE8)
     }
     Box(
         modifier = modifier
@@ -213,6 +214,17 @@ fun CategoryIcon(category: Category, modifier: Modifier = Modifier) {
                     // 镜内经纬线
                     drawLine(ink, Offset(w * 0.3f, h * 0.42f), Offset(w * 0.54f, h * 0.42f), stroke.width * 0.8f, StrokeCap.Round)
                     drawLine(ink, Offset(w * 0.42f, h * 0.3f), Offset(w * 0.42f, h * 0.54f), stroke.width * 0.8f, StrokeCap.Round)
+                }
+                Category.OTHER -> {
+                    // 地球（联网来源）
+                    drawCircle(
+                        color = ink,
+                        radius = w * 0.3f,
+                        center = Offset(w * 0.5f, h * 0.5f),
+                        style = stroke
+                    )
+                    drawLine(ink, Offset(w * 0.2f, h * 0.5f), Offset(w * 0.8f, h * 0.5f), stroke.width * 0.8f, StrokeCap.Round)
+                    drawLine(ink, Offset(w * 0.5f, h * 0.2f), Offset(w * 0.5f, h * 0.8f), stroke.width * 0.8f, StrokeCap.Round)
                 }
             }
         }
