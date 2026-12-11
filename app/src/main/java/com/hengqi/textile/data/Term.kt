@@ -7,7 +7,9 @@ enum class Category(val key: String, val nameZh: String, val nameEn: String) {
     FIBER("fiber", "纤维", "Fiber"),
     FABRIC("fabric", "面料", "Fabric"),
     CRAFT("craft", "工艺", "Craft / Process"),
-    TESTING("testing", "检测", "Testing");
+    TESTING("testing", "检测", "Testing"),
+    /** 联网搜索存下来的词条，不属于本地四大分类。 */
+    OTHER("online", "网络", "Online");
 
     companion object {
         fun fromKey(key: String): Category =
@@ -31,7 +33,13 @@ data class Term(
     val confusion: String,
     val exampleEn: String,
     val exampleZh: String,
-    val image: String
+    val image: String,
+    /** 联网搜索来的词条为 true，本地 500 词为 false。 */
+    val isOnline: Boolean = false,
+    /** 联网词条的来源名称，如 "Wikipedia"，本地词条为空。 */
+    val source: String = "",
+    /** 联网词条的配图直链（Wikipedia 缩略图或 Openverse），本地词条为空。 */
+    val imageUrl: String? = null
 )
 
 /** 解析 terms.json 全文。纯函数，便于单元测试。 */

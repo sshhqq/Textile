@@ -42,6 +42,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.hengqi.textile.data.Category
 import com.hengqi.textile.data.FavoritesStore
+import com.hengqi.textile.data.OnlineTermStore
+import com.hengqi.textile.data.searchOnline
 import com.hengqi.textile.data.Term
 import com.hengqi.textile.data.TermRepository
 import com.hengqi.textile.data.dailyTerm
@@ -67,6 +69,10 @@ private enum class Tab(val label: String, val icon: ImageVector) {
 fun TextileApp() {
     val context = LocalContext.current
     val terms = remember { TermRepository.load(context) }
+    // 以前联网搜到并存下来的词条：和本地 500 词一起参与搜索/收藏/详情，
+    // 但每日一词只从本地 500 词里轮换。
+    var onlineTerms by remember { mutableStateOf(OnlineTermStore.load(context)) }
+    val allTerms = remember(terms, onlineTerms) { terms + onlineTerms }
     val favoritesStore = remember { FavoritesStore(context) }
     var favoriteIds by remember { mutableStateOf(favoritesStore.load()) }
     var screen by remember { mutableStateOf<Screen>(Screen.Home) }
@@ -145,7 +151,7 @@ fun TextileApp() {
                 Screen.Favorites -> TermListScreen(
                     title = "收藏",
                     listState = listState("favorites"),
-                    terms = terms.filter { it.id in favoriteIds },
+                    terms = allTerms.filter { it.id in favoriteIds },
                     emptyText = "还没有收藏的术语\n在词条页点右上角星星收藏",
                     onBack = null,
                     onOpenTerm = { term -> navigate(Screen.Detail(term)) }
@@ -159,12 +165,16 @@ fun TextileApp() {
                     onOpenTerm = { term -> navigate(Screen.Detail(term)) }
                 )
                 is Screen.Search -> SearchScreen(
-                    allTerms = terms,
+                    allTerms = allTerms,
                     query = searchQuery,
                     onQueryChange = { searchQuery = it },
                     listState = listState("search"),
                     onBack = { goBack() },
-                    onOpenTerm = { term -> navigate(Screen.Detail(term)) }
+                    onOpenTerm = { term -> navigate(Screen.Detail(term)) },
+                    onSearchOnline = { query -> searchOnline(query) },
+                    onOnlineTermSaved = { term ->
+                        onlineTerms = OnlineTermStore.save(context, onlineTerms, term)
+                    }
                 )
                 is Screen.Detail -> TermDetailScreen(
                     term = current.term,

@@ -26,6 +26,8 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
@@ -43,6 +45,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import coil.compose.AsyncImage
 import com.hengqi.textile.data.Category
 import com.hengqi.textile.data.Term
 import com.hengqi.textile.ui.theme.IosColors
@@ -68,6 +71,33 @@ fun AssetImage(imageName: String, modifier: Modifier = Modifier) {
             contentScale = ContentScale.Crop,
             modifier = modifier
         )
+    } else {
+        Box(modifier = modifier.background(Color(0xFFE9EDE8)))
+    }
+}
+
+/**
+ * 词条配图：联网词条用 imageUrl（Coil 加载，失败显示浅灰占位），
+ * 本地词条用 assets 配图，什么都没有时显示浅灰占位。
+ */
+@Composable
+fun TermImage(term: Term, modifier: Modifier = Modifier) {
+    val imageUrl = term.imageUrl
+    if (!imageUrl.isNullOrBlank()) {
+        var failed by remember(term.id) { mutableStateOf(false) }
+        if (failed) {
+            Box(modifier = modifier.background(Color(0xFFE9EDE8)))
+        } else {
+            AsyncImage(
+                model = imageUrl,
+                contentDescription = null,
+                contentScale = ContentScale.Crop,
+                modifier = modifier,
+                onError = { failed = true }
+            )
+        }
+    } else if (term.image.isNotBlank()) {
+        AssetImage(imageName = term.image, modifier = modifier)
     } else {
         Box(modifier = modifier.background(Color(0xFFE9EDE8)))
     }
@@ -197,8 +227,8 @@ fun TermRow(term: Term, onClick: () -> Unit) {
             modifier = Modifier.padding(14.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            AssetImage(
-                imageName = term.image,
+            TermImage(
+                term = term,
                 modifier = Modifier
                     .size(56.dp)
                     .clip(RoundedCornerShape(14.dp))

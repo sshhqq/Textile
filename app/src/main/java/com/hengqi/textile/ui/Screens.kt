@@ -26,9 +26,11 @@ import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.StarBorder
 import androidx.compose.material.icons.filled.VolumeUp
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -44,6 +46,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.hengqi.textile.data.Category
+import kotlinx.coroutines.delay
 import com.hengqi.textile.data.Term
 import com.hengqi.textile.data.searchTerms
 import com.hengqi.textile.ui.theme.IosColors
@@ -328,6 +331,14 @@ fun TermListScreen(
     }
 }
 
+/** 联网搜索的状态：本地搜不到时才触发。 */
+private sealed interface OnlineState {
+    data object Idle : OnlineState
+    data object Loading : OnlineState
+    data class Found(val term: Term) : OnlineState
+    data object NotFound : OnlineState
+}
+
 @Composable
 fun SearchScreen(
     allTerms: List<Term>,
@@ -335,9 +346,29 @@ fun SearchScreen(
     onQueryChange: (String) -> Unit,
     listState: LazyListState,
     onBack: () -> Unit,
-    onOpenTerm: (Term) -> Unit
+    onOpenTerm: (Term) -> Unit,
+    onSearchOnline: suspend (String) -> Term?,
+    onOnlineTermSaved: (Term) -> Unit
 ) {
     val results = remember(query, allTerms) { searchTerms(allTerms, query) }
+    var onlineState by remember { mutableStateOf<OnlineState>(OnlineState.Idle) }
+    // 本地搜不到才联网：等 500ms 防抖，搜到就存下来（下次断网也能看），
+    // 搜不到就提示。本地一旦有了结果（包括刚存下来的），就不再联网。
+    LaunchedEffect(query, results.isEmpty()) {
+        if (query.isBlank() || results.isNotEmpty()) {
+            onlineState = OnlineState.Idle
+        } else {
+            onlineState = OnlineState.Loading
+            delay(500)
+            val found = onSearchOnline(query)
+            if (found != null) {
+                onOnlineTermSaved(found)
+                onlineState = OnlineState.Found(found)
+            } else {
+                onlineState = OnlineState.NotFound
+            }
+        }
+    }
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -364,15 +395,53 @@ fun SearchScreen(
         SearchField(value = query, onValueChange = onQueryChange)
         Spacer(Modifier.height(16.dp))
         if (results.isEmpty()) {
-            Text(
-                text = "没有找到「$query」相关的术语",
-                fontSize = 16.sp,
-                color = IosColors.SecondaryLabel,
-                textAlign = TextAlign.Center,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(top = 60.dp)
-            )
+            when (val state = onlineState) {
+                OnlineState.Idle -> {
+                    Text(
+                        text = "没有找到「$query」相关的术语",
+                        fontSize = 16.sp,
+                        color = IosColors.SecondaryLabel,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(top = 60.dp)
+                    )
+                }
+                OnlineState.Loading -> {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(top = 60.dp),
+                        horizontalArrangement = Arrangement.Center,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        CircularProgressIndicator(modifier = Modifier.size(20.dp))
+                        Spacer(Modifier.width(10.dp))
+                        Text(
+                            text = "本地没有，正在联网搜索…",
+                            fontSize = 16.sp,
+                            color = IosColors.SecondaryLabel
+                        )
+                    }
+                }
+                is OnlineState.Found -> {
+                    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                        OnlineResultBadge(source = state.term.source)
+                        TermRow(term = state.term) { onOpenTerm(state.term) }
+                    }
+                }
+                OnlineState.NotFound -> {
+                    Text(
+                        text = "本地没有这个词，网上也没找到",
+                        fontSize = 16.sp,
+                        color = IosColors.SecondaryLabel,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(top = 60.dp)
+                    )
+                }
+            }
         } else {
             LazyColumn(
                 state = listState,
@@ -384,6 +453,32 @@ fun SearchScreen(
                 }
             }
         }
+    }
+}
+
+/** 联网搜索结果的标识：与本地词条一眼区分开。 */
+@Composable
+private fun OnlineResultBadge(source: String) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(10.dp))
+            .background(Color(0xFFEAF3FF))
+            .padding(horizontal = 12.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text(
+            text = "联网搜索结果",
+            fontSize = 14.sp,
+            fontWeight = FontWeight.SemiBold,
+            color = IosColors.Blue
+        )
+        Spacer(Modifier.width(8.dp))
+        Text(
+            text = "来源：$source",
+            fontSize = 14.sp,
+            color = IosColors.SecondaryLabel
+        )
     }
 }
 
@@ -425,13 +520,16 @@ fun TermDetailScreen(
             }
         }
         item {
-            AssetImage(
-                imageName = term.image,
+            TermImage(
+                term = term,
                 modifier = Modifier
                     .fillMaxWidth()
                     .height(260.dp)
                     .clip(RoundedCornerShape(24.dp))
             )
+        }
+        if (term.isOnline) {
+            item { OnlineResultBadge(source = term.source) }
         }
         item {
             Column {
@@ -443,17 +541,21 @@ fun TermDetailScreen(
                 )
                 Spacer(Modifier.height(6.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(
-                        text = "${term.nameEn} · ${term.pinyin}",
-                        fontSize = 19.sp,
-                        color = IosColors.SecondaryLabel
-                    )
-                    Spacer(Modifier.width(10.dp))
+                    val subTitle = listOf(term.nameEn, term.pinyin)
+                        .filter { it.isNotBlank() }.joinToString(" · ")
+                    if (subTitle.isNotBlank()) {
+                        Text(
+                            text = subTitle,
+                            fontSize = 19.sp,
+                            color = IosColors.SecondaryLabel
+                        )
+                        Spacer(Modifier.width(10.dp))
+                    }
                     Box(
                         modifier = Modifier
                             .clip(RoundedCornerShape(50))
                             .background(IosColors.SearchField)
-                            .clickable { speaker.speak(term.nameEn) }
+                            .clickable { speaker.speak(term.nameEn.ifBlank { term.nameZh }) }
                             .padding(8.dp)
                     ) {
                         Icon(
@@ -477,15 +579,18 @@ fun TermDetailScreen(
                         )
                     }
                 }
-                Spacer(Modifier.height(8.dp))
-                Text(
-                    text = term.tagline,
-                    fontSize = 16.sp,
-                    color = IosColors.SecondaryLabel
-                )
+                if (term.tagline.isNotBlank()) {
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        text = term.tagline,
+                        fontSize = 16.sp,
+                        color = IosColors.SecondaryLabel
+                    )
+                }
             }
         }
         item { DetailCard(title = "详细解释", body = term.definition) }
+        if (term.features.isNotEmpty()) {
         item {
             IosCard(modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.padding(18.dp)) {
@@ -510,8 +615,14 @@ fun TermDetailScreen(
                 }
             }
         }
-        item { DetailCard(title = "常见用途", body = term.uses) }
-        item { DetailCard(title = "易混淆对比", body = term.confusion) }
+        }
+        if (term.uses.isNotBlank()) {
+            item { DetailCard(title = "常见用途", body = term.uses) }
+        }
+        if (term.confusion.isNotBlank()) {
+            item { DetailCard(title = "易混淆对比", body = term.confusion) }
+        }
+        if (term.exampleEn.isNotBlank()) {
         item {
             IosCard(modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.padding(18.dp)) {
@@ -549,6 +660,7 @@ fun TermDetailScreen(
                     )
                 }
             }
+        }
         }
     }
 }
